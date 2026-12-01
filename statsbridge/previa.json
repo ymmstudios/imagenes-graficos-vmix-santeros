@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1796126524774,
+ "publishedAt": 1796126550268,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -1312,11 +1312,131 @@
     "spg": "0.8",
     "fg": "34.0",
     "tp": "25.0"
+   },
+   "Santeros · Aguada|Joessel Jimenez": {
+    "ppg": "2.3",
+    "rpg": "0.8",
+    "apg": "0.8",
+    "spg": "0.2",
+    "fg": "30.0",
+    "tp": "12.5"
+   },
+   "Santeros · Aguada|Nehiel Perez": {
+    "ppg": "7.6",
+    "rpg": "1.4",
+    "apg": "1.6",
+    "spg": "1.0",
+    "fg": "37.8",
+    "tp": "38.2"
+   },
+   "Santeros · Aguada|Edyf Camara": {
+    "ppg": "1.8",
+    "rpg": "2.2",
+    "apg": "0.2",
+    "spg": "0.3",
+    "fg": "27.8",
+    "tp": "12.5"
+   },
+   "Santeros · Aguada|Carlos Franco": {
+    "ppg": "6.6",
+    "rpg": "6.4",
+    "apg": "1.1",
+    "spg": "0.7",
+    "fg": "34.0",
+    "tp": "28.6"
+   },
+   "Santeros · Aguada|Michael Floyd": {
+    "ppg": "0.0",
+    "rpg": "0.0",
+    "apg": "0.0",
+    "spg": "0.3",
+    "fg": "0.0",
+    "tp": "0.0"
+   },
+   "Santeros · Aguada|Kenneth Lopez": {
+    "ppg": "8.0",
+    "rpg": "4.5",
+    "apg": "2.0",
+    "spg": "1.0",
+    "fg": "27.9",
+    "tp": "20.9"
+   },
+   "Santeros · Aguada|Yamil Mercado": {
+    "ppg": "1.0",
+    "rpg": "0.5",
+    "apg": "0.3",
+    "spg": "0.3",
+    "fg": "66.7",
+    "tp": "0.0"
+   },
+   "Santeros · Aguada|Yanuel Ramos": {
+    "ppg": "8.2",
+    "rpg": "2.0",
+    "apg": "6.5",
+    "spg": "2.3",
+    "fg": "28.6",
+    "tp": "25.0"
+   },
+   "Santeros · Aguada|Kelvin Chaparro": {
+    "ppg": "0.0",
+    "rpg": "1.0",
+    "apg": "0.3",
+    "spg": "0.0",
+    "fg": "0.0",
+    "tp": "0.0"
+   },
+   "Santeros · Aguada|Hectiel Castillo": {
+    "ppg": "0.5",
+    "rpg": "1.8",
+    "apg": "0.5",
+    "spg": "0.8",
+    "fg": "12.5",
+    "tp": "0.0"
+   },
+   "Santeros · Aguada|Justin Davis": {
+    "ppg": "24.8",
+    "rpg": "7.5",
+    "apg": "3.2",
+    "spg": "1.5",
+    "fg": "54.9",
+    "tp": "47.6"
+   },
+   "Santeros · Aguada|Jeriel Zayas": {
+    "ppg": "17.6",
+    "rpg": "4.4",
+    "apg": "5.1",
+    "spg": "1.7",
+    "fg": "53.3",
+    "tp": "30.3"
+   },
+   "Santeros · Aguada|Kerry Lorenzo": {
+    "ppg": "7.2",
+    "rpg": "7.2",
+    "apg": "1.8",
+    "spg": "1.0",
+    "fg": "42.4",
+    "tp": "10.0"
+   },
+   "Santeros · Aguada|Carlos Barea": {
+    "ppg": "8.1",
+    "rpg": "7.9",
+    "apg": "2.4",
+    "spg": "1.0",
+    "fg": "62.2",
+    "tp": "25.0"
+   },
+   "Santeros · Aguada|Keven Caban": {
+    "ppg": "1.0",
+    "rpg": "2.8",
+    "apg": "0.8",
+    "spg": "0.3",
+    "fg": "40.0",
+    "tp": "0.0"
    }
   },
   "meta": {
-   "rev": 44,
-   "savedAt": 1796126520309,
+   "rev": 45,
+   "savedAt": 1796126545868,
    "savedBy": "LOQYanier"
   }
  },
