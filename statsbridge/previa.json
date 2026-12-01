@@ -1,15 +1,23 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1796126550268,
- "publishedBy": "LOQYanier",
+ "publishedAt": 1796165836720,
+ "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
   "config": {
-   "baseUrl": "https://raw.githubusercontent.com/ymmstudios/imagenes-graficos-vmix-santeros/main/",
+   "baseUrl": "https://raw.githubusercontent.com/ymmstudios/imagenes-graficos-vmix-santeros/",
    "defaultPhoto": ""
   },
   "players": [
+   {
+    "team": "Santeros · Aguada",
+    "first": "Justin",
+    "last": "Cuevas",
+    "num": "00",
+    "pos": "F",
+    "file": "Santeros/Justin_Cuevas.png"
+   },
    {
     "team": "Santeros · Aguada",
     "first": "Nehiel",
@@ -76,6 +84,22 @@
    },
    {
     "team": "Santeros · Aguada",
+    "first": "Yeriel",
+    "last": "Noriega",
+    "num": "18",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Santeros · Aguada",
+    "first": "Kevin",
+    "last": "Lorenzo",
+    "num": "21",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Santeros · Aguada",
     "first": "Yamil",
     "last": "Mercado",
     "num": "8",
@@ -107,31 +131,7 @@
     "file": "Santeros/Keven_Caban.png"
    },
    {
-    "team": "Santeros · Aguada",
-    "first": "Joessel",
-    "last": "Jimenez",
-    "num": "0",
-    "pos": "G",
-    "file": "Santeros/Joessel_Jimenez.png"
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Michael",
-    "last": "Floyd",
-    "num": "5",
-    "pos": "",
-    "file": "Santeros/Michael_Floyd.png"
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Hectiel",
-    "last": "Castillo",
-    "num": "12",
-    "pos": "F",
-    "file": "Santeros/Hecdiel_Castillo.png"
-   },
-   {
-    "team": "Gallitos · Isabela",
+    "team": "La tribu · Mayagüez",
     "first": "Anthony",
     "last": "Goss",
     "num": "0",
@@ -356,10 +356,18 @@
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Yahir",
-    "last": "Ramos",
-    "num": "2",
+    "first": "Jan",
+    "last": "Rodriguez",
+    "num": "1",
     "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
+    "first": "Khalil",
+    "last": "Stevenson",
+    "num": "2",
+    "pos": "G",
     "file": ""
    },
    {
@@ -380,10 +388,34 @@
    },
    {
     "team": "Gallitos · Isabela",
+    "first": "Jonathan",
+    "last": "Segui",
+    "num": "8",
+    "pos": "SG",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
+    "first": "Daniel",
+    "last": "Perez",
+    "num": "9",
+    "pos": "C",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
     "first": "Gabriel",
     "last": "Rosario",
     "num": "13",
     "pos": "C",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
+    "first": "Lionel",
+    "last": "Crispin",
+    "num": "14",
+    "pos": "PG",
     "file": ""
    },
    {
@@ -396,41 +428,25 @@
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Marcos",
-    "last": "Velez",
-    "num": "19",
-    "pos": "C",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Hector",
-    "last": "Silva",
-    "num": "23",
-    "pos": "G",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
     "first": "Joseph",
     "last": "Dimaio",
-    "num": "27",
+    "num": "20",
     "pos": "F",
     "file": ""
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Eliel",
-    "last": "Huertas",
-    "num": "33",
+    "first": "Yahir",
+    "last": "Cordero",
+    "num": "24",
     "pos": "G",
     "file": ""
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Dereck",
-    "last": "Sepulveda",
-    "num": "34",
+    "first": "Gilberto",
+    "last": "Vargas",
+    "num": "30",
     "pos": "G",
     "file": ""
    },
@@ -438,8 +454,16 @@
     "team": "Gallitos · Isabela",
     "first": "Jeremy",
     "last": "Altreche",
-    "num": "41",
-    "pos": "G",
+    "num": "31",
+    "pos": "SG",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
+    "first": "Marvin",
+    "last": "Mantilla",
+    "num": "45",
+    "pos": "C",
     "file": ""
    },
    {
@@ -1177,6 +1201,30 @@
     "num": "32",
     "pos": "F",
     "file": ""
+   },
+   {
+    "team": "Santeros · Aguada",
+    "first": "Joessel",
+    "last": "Jimenez",
+    "num": "0",
+    "pos": "G",
+    "file": "Santeros/Joessel_Jimenez.png"
+   },
+   {
+    "team": "Santeros · Aguada",
+    "first": "Michael",
+    "last": "Floyd",
+    "num": "5",
+    "pos": "",
+    "file": "Santeros/Michael_Floyd.png"
+   },
+   {
+    "team": "Santeros · Aguada",
+    "first": "Hectiel",
+    "last": "Castillo",
+    "num": "12",
+    "pos": "F",
+    "file": "Santeros/Hecdiel_Castillo.png"
    }
   ],
   "teams": {
@@ -1188,266 +1236,97 @@
     "reb": "53",
     "to": "15",
     "fort": [
-     "Test 1",
-     "TEst2",
-     "TEST 3"
+     "Defender la Pintura",
+     "Hacer sentir a Justin Davis como parte del grupo",
+     "Consistencia"
     ],
     "tend": [
-     "Contra 1",
-     "Contra 2",
-     "contra 3"
+     " ",
+     " ",
+     " "
     ],
-    "clave": " Defender la Pintura"
+    "clave": " "
+   },
+   "Cafeteros · Yauco": {
+    "record": "",
+    "oppPpg": "",
+    "tp": "",
+    "ppg": "",
+    "reb": "",
+    "to": "",
+    "fort": [
+     "",
+     "",
+     ""
+    ],
+    "tend": [
+     "",
+     "",
+     ""
+    ],
+    "clave": ""
    }
   },
   "pstats": {
-   "Gallitos · Isabela|Yahir Ramos": {
-    "ppg": "2.8",
-    "rpg": "1.9",
-    "apg": "0.3",
-    "spg": "0.0",
-    "fg": "33.3",
-    "tp": "50.0"
-   },
-   "Gallitos · Isabela|Janiel Deliz": {
-    "ppg": "7.3",
-    "rpg": "5.4",
-    "apg": "2.9",
-    "spg": "2.3",
-    "fg": "31.5",
-    "tp": "23.8"
-   },
-   "Gallitos · Isabela|Javier Quinones": {
-    "ppg": "14.9",
-    "rpg": "6.5",
-    "apg": "2.6",
-    "spg": "1.5",
-    "fg": "45.2",
-    "tp": "35.1"
-   },
-   "Gallitos · Isabela|Gabriel Rosario": {
-    "ppg": "8.9",
-    "rpg": "4.5",
-    "apg": "2.3",
-    "spg": "1.4",
-    "fg": "36.1",
-    "tp": "30.8"
-   },
-   "Gallitos · Isabela|Joel Lopez": {
-    "ppg": "4.2",
-    "rpg": "1.4",
-    "apg": "0.8",
-    "spg": "0.2",
-    "fg": "28.6",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Marcos Velez": {
-    "ppg": "10.0",
-    "rpg": "5.6",
-    "apg": "1.3",
-    "spg": "1.5",
-    "fg": "64.0",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Hector Silva": {
-    "ppg": "0.0",
-    "rpg": "0.7",
-    "apg": "0.0",
-    "spg": "0.0",
-    "fg": "0.0",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Joseph Dimaio": {
-    "ppg": "9.0",
-    "rpg": "5.3",
-    "apg": "1.3",
-    "spg": "0.9",
-    "fg": "41.3",
-    "tp": "11.8"
-   },
-   "Gallitos · Isabela|Eliel Huertas": {
-    "ppg": "0.8",
-    "rpg": "0.6",
-    "apg": "0.6",
-    "spg": "0.8",
-    "fg": "28.6",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Dereck Sepulveda": {
-    "ppg": "2.0",
-    "rpg": "0.0",
-    "apg": "0.5",
-    "spg": "0.3",
-    "fg": "30.0",
-    "tp": "16.7"
-   },
-   "Gallitos · Isabela|Jeremy Altreche": {
-    "ppg": "0.0",
-    "rpg": "0.0",
-    "apg": "0.0",
-    "spg": "0.0",
-    "fg": "0.0",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Anthony Goss": {
-    "ppg": "3.5",
-    "rpg": "1.1",
-    "apg": "2.0",
-    "spg": "1.1",
-    "fg": "36.0",
-    "tp": "23.1"
-   },
-   "Gallitos · Isabela|Leroy Crispin": {
-    "ppg": "5.4",
-    "rpg": "2.3",
-    "apg": "2.1",
-    "spg": "0.5",
-    "fg": "36.4",
-    "tp": "40.0"
-   },
-   "Gallitos · Isabela|Isaac Velez": {
-    "ppg": "6.0",
-    "rpg": "3.1",
-    "apg": "2.0",
-    "spg": "0.8",
-    "fg": "34.0",
-    "tp": "25.0"
-   },
-   "Santeros · Aguada|Joessel Jimenez": {
-    "ppg": "2.3",
-    "rpg": "0.8",
-    "apg": "0.8",
-    "spg": "0.2",
-    "fg": "30.0",
-    "tp": "12.5"
-   },
    "Santeros · Aguada|Nehiel Perez": {
-    "ppg": "7.6",
-    "rpg": "1.4",
-    "apg": "1.6",
-    "spg": "1.0",
-    "fg": "37.8",
-    "tp": "38.2"
-   },
-   "Santeros · Aguada|Edyf Camara": {
-    "ppg": "1.8",
-    "rpg": "2.2",
-    "apg": "0.2",
-    "spg": "0.3",
-    "fg": "27.8",
-    "tp": "12.5"
-   },
-   "Santeros · Aguada|Carlos Franco": {
-    "ppg": "6.6",
-    "rpg": "6.4",
-    "apg": "1.1",
-    "spg": "0.7",
-    "fg": "34.0",
-    "tp": "28.6"
-   },
-   "Santeros · Aguada|Michael Floyd": {
-    "ppg": "0.0",
-    "rpg": "0.0",
-    "apg": "0.0",
-    "spg": "0.3",
-    "fg": "0.0",
-    "tp": "0.0"
-   },
-   "Santeros · Aguada|Kenneth Lopez": {
-    "ppg": "8.0",
-    "rpg": "4.5",
-    "apg": "2.0",
-    "spg": "1.0",
-    "fg": "27.9",
-    "tp": "20.9"
-   },
-   "Santeros · Aguada|Yamil Mercado": {
-    "ppg": "1.0",
-    "rpg": "0.5",
-    "apg": "0.3",
-    "spg": "0.3",
-    "fg": "66.7",
-    "tp": "0.0"
-   },
-   "Santeros · Aguada|Yanuel Ramos": {
-    "ppg": "8.2",
-    "rpg": "2.0",
-    "apg": "6.5",
-    "spg": "2.3",
-    "fg": "28.6",
-    "tp": "25.0"
-   },
-   "Santeros · Aguada|Kelvin Chaparro": {
-    "ppg": "0.0",
-    "rpg": "1.0",
-    "apg": "0.3",
-    "spg": "0.0",
-    "fg": "0.0",
-    "tp": "0.0"
-   },
-   "Santeros · Aguada|Hectiel Castillo": {
-    "ppg": "0.5",
-    "rpg": "1.8",
-    "apg": "0.5",
-    "spg": "0.8",
-    "fg": "12.5",
-    "tp": "0.0"
-   },
-   "Santeros · Aguada|Justin Davis": {
-    "ppg": "24.8",
-    "rpg": "7.5",
-    "apg": "3.2",
-    "spg": "1.5",
-    "fg": "54.9",
-    "tp": "47.6"
-   },
-   "Santeros · Aguada|Jeriel Zayas": {
-    "ppg": "17.6",
-    "rpg": "4.4",
-    "apg": "5.1",
-    "spg": "1.7",
-    "fg": "53.3",
-    "tp": "30.3"
-   },
-   "Santeros · Aguada|Kerry Lorenzo": {
-    "ppg": "7.2",
-    "rpg": "7.2",
-    "apg": "1.8",
-    "spg": "1.0",
-    "fg": "42.4",
-    "tp": "10.0"
+    "ppg": "14",
+    "rpg": "4",
+    "apg": "2",
+    "spg": "",
+    "fg": "",
+    "tp": "33.3"
    },
    "Santeros · Aguada|Carlos Barea": {
-    "ppg": "8.1",
-    "rpg": "7.9",
-    "apg": "2.4",
-    "spg": "1.0",
-    "fg": "62.2",
-    "tp": "25.0"
-   },
-   "Santeros · Aguada|Keven Caban": {
-    "ppg": "1.0",
-    "rpg": "2.8",
-    "apg": "0.8",
-    "spg": "0.3",
-    "fg": "40.0",
-    "tp": "0.0"
+    "ppg": "14",
+    "rpg": "13",
+    "apg": "3",
+    "spg": "",
+    "fg": "83.3",
+    "tp": "0"
    }
   },
   "meta": {
-   "rev": 45,
-   "savedAt": 1796126545868,
-   "savedBy": "LOQYanier"
+   "rev": 86,
+   "savedAt": 1794178092750,
+   "savedBy": "Danny-PC"
   }
  },
  "manual": {
   "sheets": [
    {
-    "name": "Manual 1",
-    "slug": "manual-1",
+    "name": "Polo CG",
+    "slug": "polo-cg",
     "cols": [
      "TITULO",
      "TEXTO"
+    ],
+    "rows": [
+     [
+      "Geovanny Polo",
+      "Analista"
+     ]
+    ]
+   },
+   {
+    "name": "issary CG",
+    "slug": "issary-cg",
+    "cols": [
+     "A",
+     "B"
+    ],
+    "rows": [
+     [
+      "Issary Cotto",
+      "Analista"
+     ]
+    ]
+   },
+   {
+    "name": "CONTEXTO",
+    "slug": "contexto",
+    "cols": [
+     "A",
+     "B"
     ],
     "rows": [
      [
