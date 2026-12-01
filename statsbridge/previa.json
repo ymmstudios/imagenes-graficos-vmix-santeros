@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1796122362593,
+ "publishedAt": 1796122402883,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -356,18 +356,10 @@
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Jan",
-    "last": "Rodriguez",
-    "num": "1",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Khalil",
-    "last": "Stevenson",
+    "first": "Yahir",
+    "last": "Ramos",
     "num": "2",
-    "pos": "G",
+    "pos": "F",
     "file": ""
    },
    {
@@ -388,34 +380,10 @@
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Jonathan",
-    "last": "Segui",
-    "num": "8",
-    "pos": "SG",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Daniel",
-    "last": "Perez",
-    "num": "9",
-    "pos": "C",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
     "first": "Gabriel",
     "last": "Rosario",
     "num": "13",
     "pos": "C",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Lionel",
-    "last": "Crispin",
-    "num": "14",
-    "pos": "PG",
     "file": ""
    },
    {
@@ -428,25 +396,41 @@
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Joseph",
-    "last": "Dimaio",
-    "num": "20",
-    "pos": "F",
+    "first": "Marcos",
+    "last": "Velez",
+    "num": "19",
+    "pos": "C",
     "file": ""
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Yahir",
-    "last": "Cordero",
-    "num": "24",
+    "first": "Hector",
+    "last": "Silva",
+    "num": "23",
     "pos": "G",
     "file": ""
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Gilberto",
-    "last": "Vargas",
-    "num": "30",
+    "first": "Joseph",
+    "last": "Dimaio",
+    "num": "27",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
+    "first": "Eliel",
+    "last": "Huertas",
+    "num": "33",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
+    "first": "Dereck",
+    "last": "Sepulveda",
+    "num": "34",
     "pos": "G",
     "file": ""
    },
@@ -454,16 +438,16 @@
     "team": "Gallitos · Isabela",
     "first": "Jeremy",
     "last": "Altreche",
-    "num": "31",
-    "pos": "SG",
+    "num": "41",
+    "pos": "G",
     "file": ""
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Marvin",
-    "last": "Mantilla",
+    "first": "Anthony",
+    "last": "Goss",
     "num": "45",
-    "pos": "C",
+    "pos": "G",
     "file": ""
    },
    {
@@ -1250,8 +1234,8 @@
   },
   "pstats": {},
   "meta": {
-   "rev": 36,
-   "savedAt": 1794146090881,
+   "rev": 37,
+   "savedAt": 1796122398776,
    "savedBy": "LOQYanier"
   }
  },
