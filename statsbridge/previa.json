@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1796165836720,
+ "publishedAt": 1796165983715,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -10,14 +10,6 @@
    "defaultPhoto": ""
   },
   "players": [
-   {
-    "team": "Santeros · Aguada",
-    "first": "Justin",
-    "last": "Cuevas",
-    "num": "00",
-    "pos": "F",
-    "file": "Santeros/Justin_Cuevas.png"
-   },
    {
     "team": "Santeros · Aguada",
     "first": "Nehiel",
@@ -84,22 +76,6 @@
    },
    {
     "team": "Santeros · Aguada",
-    "first": "Yeriel",
-    "last": "Noriega",
-    "num": "18",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Kevin",
-    "last": "Lorenzo",
-    "num": "21",
-    "pos": "G",
-    "file": ""
-   },
-   {
-    "team": "Santeros · Aguada",
     "first": "Yamil",
     "last": "Mercado",
     "num": "8",
@@ -131,7 +107,31 @@
     "file": "Santeros/Keven_Caban.png"
    },
    {
-    "team": "La tribu · Mayagüez",
+    "team": "Santeros · Aguada",
+    "first": "Joessel",
+    "last": "Jimenez",
+    "num": "0",
+    "pos": "G",
+    "file": "Santeros/Joessel_Jimenez.png"
+   },
+   {
+    "team": "Santeros · Aguada",
+    "first": "Michael",
+    "last": "Floyd",
+    "num": "5",
+    "pos": "",
+    "file": "Santeros/Michael_Floyd.png"
+   },
+   {
+    "team": "Santeros · Aguada",
+    "first": "Hectiel",
+    "last": "Castillo",
+    "num": "12",
+    "pos": "F",
+    "file": "Santeros/Hecdiel_Castillo.png"
+   },
+   {
+    "team": "Gallitos · Isabela",
     "first": "Anthony",
     "last": "Goss",
     "num": "0",
@@ -356,18 +356,10 @@
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Jan",
-    "last": "Rodriguez",
-    "num": "1",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Khalil",
-    "last": "Stevenson",
+    "first": "Yahir",
+    "last": "Ramos",
     "num": "2",
-    "pos": "G",
+    "pos": "F",
     "file": ""
    },
    {
@@ -388,34 +380,10 @@
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Jonathan",
-    "last": "Segui",
-    "num": "8",
-    "pos": "SG",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Daniel",
-    "last": "Perez",
-    "num": "9",
-    "pos": "C",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
     "first": "Gabriel",
     "last": "Rosario",
     "num": "13",
     "pos": "C",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Lionel",
-    "last": "Crispin",
-    "num": "14",
-    "pos": "PG",
     "file": ""
    },
    {
@@ -428,25 +396,41 @@
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Joseph",
-    "last": "Dimaio",
-    "num": "20",
-    "pos": "F",
+    "first": "Marcos",
+    "last": "Velez",
+    "num": "19",
+    "pos": "C",
     "file": ""
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Yahir",
-    "last": "Cordero",
-    "num": "24",
+    "first": "Hector",
+    "last": "Silva",
+    "num": "23",
     "pos": "G",
     "file": ""
    },
    {
     "team": "Gallitos · Isabela",
-    "first": "Gilberto",
-    "last": "Vargas",
-    "num": "30",
+    "first": "Joseph",
+    "last": "Dimaio",
+    "num": "27",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
+    "first": "Eliel",
+    "last": "Huertas",
+    "num": "33",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
+    "first": "Dereck",
+    "last": "Sepulveda",
+    "num": "34",
     "pos": "G",
     "file": ""
    },
@@ -454,16 +438,8 @@
     "team": "Gallitos · Isabela",
     "first": "Jeremy",
     "last": "Altreche",
-    "num": "31",
-    "pos": "SG",
-    "file": ""
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Marvin",
-    "last": "Mantilla",
-    "num": "45",
-    "pos": "C",
+    "num": "41",
+    "pos": "G",
     "file": ""
    },
    {
@@ -1201,30 +1177,6 @@
     "num": "32",
     "pos": "F",
     "file": ""
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Joessel",
-    "last": "Jimenez",
-    "num": "0",
-    "pos": "G",
-    "file": "Santeros/Joessel_Jimenez.png"
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Michael",
-    "last": "Floyd",
-    "num": "5",
-    "pos": "",
-    "file": "Santeros/Michael_Floyd.png"
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Hectiel",
-    "last": "Castillo",
-    "num": "12",
-    "pos": "F",
-    "file": "Santeros/Hecdiel_Castillo.png"
    }
   ],
   "teams": {
@@ -1286,8 +1238,8 @@
    }
   },
   "meta": {
-   "rev": 86,
-   "savedAt": 1794178092750,
+   "rev": 87,
+   "savedAt": 1796165982127,
    "savedBy": "Danny-PC"
   }
  },
