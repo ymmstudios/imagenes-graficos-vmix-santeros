@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1796123921833,
+ "publishedAt": 1796125227073,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -1234,121 +1234,121 @@
   },
   "pstats": {
    "Gallitos · Isabela|Yahir Ramos": {
-    "ppg": "3",
-    "rpg": "5",
-    "apg": "0",
-    "spg": "0",
+    "ppg": "2.8",
+    "rpg": "1.9",
+    "apg": "0.3",
+    "spg": "0.0",
     "fg": "33.3",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Janiel Deliz": {
-    "ppg": "3",
-    "rpg": "4",
-    "apg": "0",
-    "spg": "1",
-    "fg": "11.1",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Javier Quinones": {
-    "ppg": "15",
-    "rpg": "6",
-    "apg": "1",
-    "spg": "1",
-    "fg": "62.5",
     "tp": "50.0"
    },
+   "Gallitos · Isabela|Janiel Deliz": {
+    "ppg": "7.3",
+    "rpg": "5.4",
+    "apg": "2.9",
+    "spg": "2.3",
+    "fg": "31.5",
+    "tp": "23.8"
+   },
+   "Gallitos · Isabela|Javier Quinones": {
+    "ppg": "14.9",
+    "rpg": "6.5",
+    "apg": "2.6",
+    "spg": "1.5",
+    "fg": "45.2",
+    "tp": "35.1"
+   },
    "Gallitos · Isabela|Gabriel Rosario": {
-    "ppg": "5",
-    "rpg": "7",
-    "apg": "6",
-    "spg": "2",
-    "fg": "25.0",
-    "tp": "0.0"
+    "ppg": "8.9",
+    "rpg": "4.5",
+    "apg": "2.3",
+    "spg": "1.4",
+    "fg": "36.1",
+    "tp": "30.8"
    },
    "Gallitos · Isabela|Joel Lopez": {
-    "ppg": "3",
-    "rpg": "1",
-    "apg": "0",
-    "spg": "0",
-    "fg": "16.7",
+    "ppg": "4.2",
+    "rpg": "1.4",
+    "apg": "0.8",
+    "spg": "0.2",
+    "fg": "28.6",
     "tp": "0.0"
    },
    "Gallitos · Isabela|Marcos Velez": {
-    "ppg": "5",
-    "rpg": "4",
-    "apg": "0",
-    "spg": "0",
-    "fg": "50.0",
+    "ppg": "10.0",
+    "rpg": "5.6",
+    "apg": "1.3",
+    "spg": "1.5",
+    "fg": "64.0",
     "tp": "0.0"
    },
    "Gallitos · Isabela|Hector Silva": {
-    "ppg": "0",
-    "rpg": "0",
-    "apg": "0",
-    "spg": "0",
+    "ppg": "0.0",
+    "rpg": "0.7",
+    "apg": "0.0",
+    "spg": "0.0",
     "fg": "0.0",
     "tp": "0.0"
    },
    "Gallitos · Isabela|Joseph Dimaio": {
-    "ppg": "7",
-    "rpg": "2",
-    "apg": "1",
-    "spg": "1",
-    "fg": "42.9",
-    "tp": "50.0"
+    "ppg": "9.0",
+    "rpg": "5.3",
+    "apg": "1.3",
+    "spg": "0.9",
+    "fg": "41.3",
+    "tp": "11.8"
    },
    "Gallitos · Isabela|Eliel Huertas": {
-    "ppg": "0",
-    "rpg": "0",
-    "apg": "0",
-    "spg": "0",
-    "fg": "0.0",
+    "ppg": "0.8",
+    "rpg": "0.6",
+    "apg": "0.6",
+    "spg": "0.8",
+    "fg": "28.6",
     "tp": "0.0"
    },
    "Gallitos · Isabela|Dereck Sepulveda": {
-    "ppg": "5",
-    "rpg": "0",
-    "apg": "1",
-    "spg": "1",
-    "fg": "50.0",
-    "tp": "0.0"
+    "ppg": "2.0",
+    "rpg": "0.0",
+    "apg": "0.5",
+    "spg": "0.3",
+    "fg": "30.0",
+    "tp": "16.7"
    },
    "Gallitos · Isabela|Jeremy Altreche": {
-    "ppg": "0",
-    "rpg": "0",
-    "apg": "0",
-    "spg": "0",
+    "ppg": "0.0",
+    "rpg": "0.0",
+    "apg": "0.0",
+    "spg": "0.0",
     "fg": "0.0",
     "tp": "0.0"
    },
    "Gallitos · Isabela|Anthony Goss": {
-    "ppg": "13",
-    "rpg": "3",
-    "apg": "3",
-    "spg": "2",
-    "fg": "80.0",
-    "tp": "100.0"
+    "ppg": "3.5",
+    "rpg": "1.1",
+    "apg": "2.0",
+    "spg": "1.1",
+    "fg": "36.0",
+    "tp": "23.1"
    },
    "Gallitos · Isabela|Leroy Crispin": {
-    "ppg": "2",
-    "rpg": "0",
-    "apg": "0",
-    "spg": "0",
-    "fg": "50.0",
-    "tp": "0.0"
+    "ppg": "5.4",
+    "rpg": "2.3",
+    "apg": "2.1",
+    "spg": "0.5",
+    "fg": "36.4",
+    "tp": "40.0"
    },
    "Gallitos · Isabela|Isaac Velez": {
-    "ppg": "6",
-    "rpg": "2",
-    "apg": "1",
-    "spg": "0",
-    "fg": "37.5",
-    "tp": "0.0"
+    "ppg": "6.0",
+    "rpg": "3.1",
+    "apg": "2.0",
+    "spg": "0.8",
+    "fg": "34.0",
+    "tp": "25.0"
    }
   },
   "meta": {
-   "rev": 41,
-   "savedAt": 1796123915117,
+   "rev": 43,
+   "savedAt": 1796125222598,
    "savedBy": "LOQYanier"
   }
  },
