@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1796122402883,
+ "publishedAt": 1796123901508,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -1232,10 +1232,123 @@
     "clave": " Defender la Pintura"
    }
   },
-  "pstats": {},
+  "pstats": {
+   "Gallitos · Isabela|Yahir Ramos": {
+    "ppg": "2",
+    "rpg": "Yahir Ramos",
+    "apg": "3",
+    "spg": "5",
+    "fg": "0",
+    "tp": "0"
+   },
+   "Gallitos · Isabela|Janiel Deliz": {
+    "ppg": "5",
+    "rpg": "Janiel Deliz",
+    "apg": "3",
+    "spg": "4",
+    "fg": "0",
+    "tp": "1"
+   },
+   "Gallitos · Isabela|Javier Quinones": {
+    "ppg": "7",
+    "rpg": "Javier Quino",
+    "apg": "15",
+    "spg": "6",
+    "fg": "1",
+    "tp": "1"
+   },
+   "Gallitos · Isabela|Gabriel Rosario": {
+    "ppg": "13",
+    "rpg": "Gabriel Rosa",
+    "apg": "5",
+    "spg": "7",
+    "fg": "6",
+    "tp": "2"
+   },
+   "Gallitos · Isabela|Joel Lopez": {
+    "ppg": "17",
+    "rpg": "Joel LopezJo",
+    "apg": "3",
+    "spg": "1",
+    "fg": "0",
+    "tp": "0"
+   },
+   "Gallitos · Isabela|Marcos Velez": {
+    "ppg": "19",
+    "rpg": "Marcos Velez",
+    "apg": "5",
+    "spg": "4",
+    "fg": "0",
+    "tp": "0"
+   },
+   "Gallitos · Isabela|Hector Silva": {
+    "ppg": "23",
+    "rpg": "Hector Silva",
+    "apg": "0",
+    "spg": "0",
+    "fg": "0",
+    "tp": "0"
+   },
+   "Gallitos · Isabela|Joseph Dimaio": {
+    "ppg": "27",
+    "rpg": "Joseph Dimai",
+    "apg": "7",
+    "spg": "2",
+    "fg": "1",
+    "tp": "1"
+   },
+   "Gallitos · Isabela|Eliel Huertas": {
+    "ppg": "33",
+    "rpg": "Eliel Huerta",
+    "apg": "0",
+    "spg": "0",
+    "fg": "0",
+    "tp": "0"
+   },
+   "Gallitos · Isabela|Dereck Sepulveda": {
+    "ppg": "34",
+    "rpg": "Dereck Sepul",
+    "apg": "5",
+    "spg": "0",
+    "fg": "1",
+    "tp": "1"
+   },
+   "Gallitos · Isabela|Jeremy Altreche": {
+    "ppg": "41",
+    "rpg": "Jeremy Altre",
+    "apg": "0",
+    "spg": "0",
+    "fg": "0",
+    "tp": "0"
+   },
+   "Gallitos · Isabela|Anthony Goss": {
+    "ppg": "45",
+    "rpg": "Anthony Goss",
+    "apg": "13",
+    "spg": "3",
+    "fg": "3",
+    "tp": "2"
+   },
+   "Gallitos · Isabela|Leroy Crispin": {
+    "ppg": "81",
+    "rpg": "Leroy Crispi",
+    "apg": "2",
+    "spg": "0",
+    "fg": "0",
+    "tp": "0"
+   },
+   "Gallitos · Isabela|Isaac Velez": {
+    "ppg": "99",
+    "rpg": "Isaac VelezI",
+    "apg": "6",
+    "spg": "2",
+    "fg": "1",
+    "tp": "0"
+   }
+  },
   "meta": {
-   "rev": 37,
-   "savedAt": 1796122398776,
+   "rev": 40,
+   "savedAt": 1796123897036,
    "savedBy": "LOQYanier"
   }
  },
