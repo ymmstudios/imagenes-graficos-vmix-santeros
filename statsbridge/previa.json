@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1796173398349,
+ "publishedAt": 1796173483720,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -1254,8 +1254,8 @@
     ],
     "rows": [
      [
-      "Carlos Rojo",
-      "Narrador"
+      "Rafael Hernandez",
+      "Auspiciador"
      ]
     ]
    },
@@ -1268,7 +1268,7 @@
     ],
     "rows": [
      [
-      "Rafael Hernandez",
+      "Carlos Rojo",
       "Auspiciador"
      ]
     ]
