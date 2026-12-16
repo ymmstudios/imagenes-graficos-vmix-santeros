@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797447594610,
+ "publishedAt": 1797447603752,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -2463,8 +2463,8 @@
     "name": "CG ENTREVISTA",
     "slug": "cg-entrevista",
     "cols": [
-     "",
-     "B"
+     "ROL",
+     ""
     ],
     "rows": [
      [
