@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797447603752,
+ "publishedAt": 1797447608709,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -2464,7 +2464,7 @@
     "slug": "cg-entrevista",
     "cols": [
      "ROL",
-     ""
+     "NOMBRE"
     ],
     "rows": [
      [
