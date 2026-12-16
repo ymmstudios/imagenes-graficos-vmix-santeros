@@ -1,14 +1,14 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797441583205,
+ "publishedAt": 1797444183132,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
   "config": {
    "baseUrl": "https://raw.githubusercontent.com/ymmstudios/imagenes-graficos-vmix-santeros/",
    "defaultPhoto": "",
-   "sheetUrl": ""
+   "sheetUrl": "https://docs.google.com/spreadsheets/d/16L37b4FLW1SgvMHk71DvN134V9dkpvWPYOWxtZSQMgU/edit?gid=1001#gid=1001"
   },
   "players": [
    {
@@ -2410,8 +2410,8 @@
    }
   },
   "meta": {
-   "rev": 94,
-   "savedAt": 1797439915846,
+   "rev": 95,
+   "savedAt": 1797444178747,
    "savedBy": "Danny-PC"
   }
  },
