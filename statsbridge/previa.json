@@ -1,16 +1,24 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797439713288,
- "publishedBy": "LOQYanier",
+ "publishedAt": 1797439779657,
+ "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
   "config": {
-   "baseUrl": "https://raw.githubusercontent.com/ymmstudios/imagenes-graficos-vmix-santeros/main/",
+   "baseUrl": "https://raw.githubusercontent.com/ymmstudios/imagenes-graficos-vmix-santeros/",
    "defaultPhoto": "",
    "sheetUrl": ""
   },
   "players": [
+   {
+    "team": "Santeros · Aguada",
+    "first": "Joessel",
+    "last": "Jimenez",
+    "num": "0",
+    "pos": "G",
+    "file": "Santeros/Joessel_Jimenez.png"
+   },
    {
     "team": "Santeros · Aguada",
     "first": "Nehiel",
@@ -37,11 +45,27 @@
    },
    {
     "team": "Santeros · Aguada",
+    "first": "Michael",
+    "last": "Floyd",
+    "num": "5",
+    "pos": "PG",
+    "file": "Santeros/Michael_Floyd.png"
+   },
+   {
+    "team": "Santeros · Aguada",
     "first": "Kenneth",
     "last": "Lopez",
     "num": "7",
     "pos": "SG",
     "file": "Santeros/Kenneth_Lopez.png"
+   },
+   {
+    "team": "Santeros · Aguada",
+    "first": "Yamil",
+    "last": "Mercado",
+    "num": "8",
+    "pos": "SG",
+    "file": "Santeros/Yamil_Mercado.png"
    },
    {
     "team": "Santeros · Aguada",
@@ -61,6 +85,14 @@
    },
    {
     "team": "Santeros · Aguada",
+    "first": "Hecdiel",
+    "last": "Castillo",
+    "num": "12",
+    "pos": "F",
+    "file": "Santeros/Hecdiel_Castillo.png"
+   },
+   {
+    "team": "Santeros · Aguada",
     "first": "Justin",
     "last": "Davis",
     "num": "13",
@@ -77,14 +109,6 @@
    },
    {
     "team": "Santeros · Aguada",
-    "first": "Yamil",
-    "last": "Mercado",
-    "num": "8",
-    "pos": "SG",
-    "file": "Santeros/Yamil_Mercado.png"
-   },
-   {
-    "team": "Santeros · Aguada",
     "first": "Kerry",
     "last": "Lorenzo",
     "num": "24",
@@ -96,7 +120,7 @@
     "first": "Carlos",
     "last": "Barea",
     "num": "29",
-    "pos": "F",
+    "pos": "C",
     "file": "Santeros/Carlos_Barea.png"
    },
    {
@@ -106,38 +130,6 @@
     "num": "32",
     "pos": "C",
     "file": "Santeros/Keven_Caban.png"
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Joessel",
-    "last": "Jimenez",
-    "num": "0",
-    "pos": "G",
-    "file": "Santeros/Joessel_Jimenez.png"
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Michael",
-    "last": "Floyd",
-    "num": "5",
-    "pos": "",
-    "file": "Santeros/Michael_Floyd.png"
-   },
-   {
-    "team": "Santeros · Aguada",
-    "first": "Hectiel",
-    "last": "Castillo",
-    "num": "12",
-    "pos": "F",
-    "file": "Santeros/Hecdiel_Castillo.png"
-   },
-   {
-    "team": "Gallitos · Isabela",
-    "first": "Anthony",
-    "last": "Goss",
-    "num": "0",
-    "pos": "G",
-    "file": ""
    },
    {
     "team": "Cafeteros · Yauco",
@@ -157,75 +149,91 @@
    },
    {
     "team": "Cafeteros · Yauco",
-    "first": "Bradley",
-    "last": "Padilla",
-    "num": "7",
-    "pos": "C",
-    "file": "Cafeteros/Bradley_Padilla.png"
-   },
-   {
-    "team": "Cafeteros · Yauco",
-    "first": "Gabriel",
-    "last": "Baez",
-    "num": "8",
+    "first": "Jaime",
+    "last": "Santiago",
+    "num": "6",
     "pos": "F",
-    "file": "Cafeteros/Gabriel_Baez.png"
+    "file": ""
    },
    {
     "team": "Cafeteros · Yauco",
-    "first": "Christian",
-    "last": "Torres",
-    "num": "10",
+    "first": "Fernando",
+    "last": "Gonzalez",
+    "num": "8",
     "pos": "G",
-    "file": "Cafeteros/Christian_Torres.png"
+    "file": ""
    },
    {
     "team": "Cafeteros · Yauco",
-    "first": "Kevin",
-    "last": "Paneto",
+    "first": "Ramon",
+    "last": "Martinez",
+    "num": "9",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Cafeteros · Yauco",
+    "first": "Marcos",
+    "last": "Wiscovitch",
     "num": "11",
-    "pos": "G",
-    "file": "Cafeteros/Kevin_Paneto.png"
+    "pos": "F",
+    "file": ""
    },
    {
     "team": "Cafeteros · Yauco",
-    "first": "Abdiel",
-    "last": "Ramos",
+    "first": "Jesus",
+    "last": "Quinones",
     "num": "12",
     "pos": "C",
     "file": ""
    },
    {
     "team": "Cafeteros · Yauco",
-    "first": "Miguel",
-    "last": "Mori",
-    "num": "13",
-    "pos": "F",
-    "file": "Cafeteros/Miguel_Mori.png"
-   },
-   {
-    "team": "Cafeteros · Yauco",
     "first": "Ernesto",
     "last": "Torres",
-    "num": "14",
+    "num": "13",
     "pos": "G",
     "file": "Cafeteros/Ernesto_Torres.png"
    },
    {
     "team": "Cafeteros · Yauco",
-    "first": "Victor",
-    "last": "Guadalupe",
-    "num": "23",
+    "first": "Jepcer",
+    "last": "Ruiz",
+    "num": "14",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Cafeteros · Yauco",
+    "first": "Justin",
+    "last": "Zayas",
+    "num": "17",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Cafeteros · Yauco",
+    "first": "Edgar",
+    "last": "Saez",
+    "num": "19",
     "pos": "F",
     "file": ""
    },
    {
     "team": "Cafeteros · Yauco",
-    "first": "Jan",
-    "last": "Hernandez",
+    "first": "Guillermo",
+    "last": "Olivieri",
     "num": "24",
-    "pos": "G",
-    "file": "Cafeteros/Jan_Hernandez.png"
+    "pos": "C",
+    "file": ""
+   },
+   {
+    "team": "Cafeteros · Yauco",
+    "first": "Marcos",
+    "last": "Martinez",
+    "num": "25",
+    "pos": "F",
+    "file": ""
    },
    {
     "team": "Cafeteros · Yauco",
@@ -237,14 +245,6 @@
    },
    {
     "team": "Cafeteros · Yauco",
-    "first": "Jaycob",
-    "last": "Rodriguez",
-    "num": "33",
-    "pos": "PF",
-    "file": "Cafeteros/Jaycob_Rodriguez.png"
-   },
-   {
-    "team": "Cafeteros · Yauco",
     "first": "Jaime",
     "last": "Perez",
     "num": "35",
@@ -253,105 +253,121 @@
    },
    {
     "team": "Explosivos · Moca",
-    "first": "Joessel",
-    "last": "Jimenez",
+    "first": "Jonathan",
+    "last": "Suarez",
     "num": "0",
     "pos": "G",
     "file": ""
    },
    {
     "team": "Explosivos · Moca",
-    "first": "Juan",
-    "last": "Soto",
-    "num": "4",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Daniel",
-    "last": "Perez",
-    "num": "5",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Jonathan",
-    "last": "Suarez",
-    "num": "7",
-    "pos": "G",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Justin",
-    "last": "Medina",
-    "num": "8",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Luis",
-    "last": "Machado",
-    "num": "10",
-    "pos": "PF",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Dariel",
-    "last": "Soto",
-    "num": "11",
-    "pos": "G",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Jerome",
-    "last": "Caraballo",
-    "num": "14",
+    "first": "Favian",
+    "last": "Beniquez",
+    "num": "1",
     "pos": "C",
     "file": ""
    },
    {
     "team": "Explosivos · Moca",
-    "first": "Janiel",
-    "last": "Medina",
-    "num": "15",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Darvin",
-    "last": "Hidalgo",
-    "num": "23",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Jantzen",
-    "last": "Cordero",
-    "num": "24",
+    "first": "Manuel",
+    "last": "Aviles",
+    "num": "3",
     "pos": "G",
-    "file": ""
-   },
-   {
-    "team": "Explosivos · Moca",
-    "first": "Joseamid",
-    "last": "Lorenzo",
-    "num": "25",
-    "pos": "C",
     "file": ""
    },
    {
     "team": "Explosivos · Moca",
     "first": "Angel",
     "last": "Gonzalez",
-    "num": "31",
+    "num": "4",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Dariel",
+    "last": "Perez",
+    "num": "7",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Juan",
+    "last": "Soto",
+    "num": "8",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Deryk",
+    "last": "Gonzalez",
+    "num": "11",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Rey",
+    "last": "Pellot",
+    "num": "12",
+    "pos": "C",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Luis",
+    "last": "Santiago",
+    "num": "23",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Joniel",
+    "last": "Lasalle",
+    "num": "25",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Milton",
+    "last": "Alemany",
+    "num": "27",
+    "pos": "C",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Ruben",
+    "last": "Soto",
+    "num": "28",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Luis",
+    "last": "Rivera",
+    "num": "30",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Darvin",
+    "last": "Hidalgo",
+    "num": "32",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Explosivos · Moca",
+    "first": "Rafael",
+    "last": "Plaza",
+    "num": "35",
     "pos": "G",
     "file": ""
    },
@@ -445,6 +461,14 @@
    },
    {
     "team": "Gallitos · Isabela",
+    "first": "Anthony",
+    "last": "Goss",
+    "num": "45",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Gallitos · Isabela",
     "first": "Leroy",
     "last": "Crispin",
     "num": "81",
@@ -469,10 +493,42 @@
    },
    {
     "team": "Industriales · Barceloneta",
+    "first": "Kenuel",
+    "last": "Pimentel",
+    "num": "1",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Industriales · Barceloneta",
+    "first": "Josean",
+    "last": "Serrano",
+    "num": "4",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Industriales · Barceloneta",
+    "first": "Jaycob",
+    "last": "Colon",
+    "num": "5",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Industriales · Barceloneta",
     "first": "Carlos",
     "last": "Feliciano",
     "num": "7",
     "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Industriales · Barceloneta",
+    "first": "Richard",
+    "last": "Rodriguez",
+    "num": "8",
+    "pos": "G",
     "file": ""
    },
    {
@@ -485,8 +541,8 @@
    },
    {
     "team": "Industriales · Barceloneta",
-    "first": "Jonathan",
-    "last": "Octaviani",
+    "first": "Joaniel",
+    "last": "Sierra",
     "num": "10",
     "pos": "G",
     "file": ""
@@ -509,18 +565,26 @@
    },
    {
     "team": "Industriales · Barceloneta",
-    "first": "Jaycob",
-    "last": "Colon",
-    "num": "21",
-    "pos": "SF",
+    "first": "Dereck",
+    "last": "Miranda",
+    "num": "14",
+    "pos": "F",
     "file": ""
    },
    {
     "team": "Industriales · Barceloneta",
-    "first": "Jan",
-    "last": "Vazquez",
-    "num": "22",
+    "first": "Christian",
+    "last": "Artiga",
+    "num": "20",
     "pos": "C",
+    "file": ""
+   },
+   {
+    "team": "Industriales · Barceloneta",
+    "first": "Lemuel",
+    "last": "Sanchez",
+    "num": "21",
+    "pos": "G",
     "file": ""
    },
    {
@@ -532,19 +596,11 @@
     "file": ""
    },
    {
-    "team": "Industriales · Barceloneta",
-    "first": "Kelvin",
-    "last": "Alvarez",
-    "num": "41",
-    "pos": "C",
-    "file": ""
-   },
-   {
-    "team": "Industriales · Barceloneta",
-    "first": "Hector",
-    "last": "Colon",
-    "num": "50",
-    "pos": "G",
+    "team": "La tribu · Mayagüez",
+    "first": "Michael",
+    "last": "Rivera",
+    "num": "1",
+    "pos": "F",
     "file": ""
    },
    {
@@ -557,34 +613,42 @@
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Nick",
-    "last": "Lucena",
+    "first": "Jadiel",
+    "last": "Ozuna",
     "num": "3",
-    "pos": "G",
+    "pos": "F",
     "file": ""
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Christian",
-    "last": "Soto",
+    "first": "Heriberto",
+    "last": "Rivera",
     "num": "4",
-    "pos": "G",
+    "pos": "F",
     "file": ""
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Jose",
-    "last": "Montalvo",
+    "first": "Gilberto",
+    "last": "Vargas",
     "num": "5",
     "pos": "G",
     "file": ""
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Kenneth",
-    "last": "Bayron",
-    "num": "7",
+    "first": "Geovanni",
+    "last": "Ayala",
+    "num": "6",
     "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "La tribu · Mayagüez",
+    "first": "Jimanny",
+    "last": "Velez",
+    "num": "7",
+    "pos": "PF",
     "file": ""
    },
    {
@@ -597,10 +661,10 @@
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Luis Edgardo",
-    "last": "Martinez",
+    "first": "Giovanni",
+    "last": "Baerga",
     "num": "9",
-    "pos": "C",
+    "pos": "F",
     "file": ""
    },
    {
@@ -621,14 +685,6 @@
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Gilberto",
-    "last": "Acevedo",
-    "num": "12",
-    "pos": "G",
-    "file": ""
-   },
-   {
-    "team": "La tribu · Mayagüez",
     "first": "John",
     "last": "Barreto",
     "num": "13",
@@ -637,58 +693,50 @@
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Miguel",
-    "last": "Andujar",
-    "num": "16",
+    "first": "Jerome",
+    "last": "Caraballo",
+    "num": "14",
     "pos": "C",
     "file": ""
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Rey",
-    "last": "Pellot",
-    "num": "18",
-    "pos": "C",
+    "first": "Jose",
+    "last": "Laguer",
+    "num": "22",
+    "pos": "SG",
     "file": ""
    },
    {
     "team": "La tribu · Mayagüez",
-    "first": "Jimanny",
-    "last": "Velez",
-    "num": "19",
-    "pos": "PF",
-    "file": ""
-   },
-   {
-    "team": "La tribu · Mayagüez",
-    "first": "Giovanni",
-    "last": "Baerga",
-    "num": "23",
-    "pos": "F",
+    "first": "Christopher",
+    "last": "Soto",
+    "num": "91",
+    "pos": "G",
     "file": ""
    },
    {
     "team": "Leñeros · Lares",
-    "first": "Jonathan",
-    "last": "Rivera",
+    "first": "Derick",
+    "last": "Morales",
+    "num": "00",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Leñeros · Lares",
+    "first": "Erick",
+    "last": "Morales",
     "num": "0",
     "pos": "G",
     "file": ""
    },
    {
     "team": "Leñeros · Lares",
-    "first": "Luis",
-    "last": "Henriquez",
+    "first": "Hector",
+    "last": "Natal",
     "num": "1",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Leñeros · Lares",
-    "first": "Alex",
-    "last": "Rodriguez",
-    "num": "2",
-    "pos": "F",
+    "pos": "G",
     "file": ""
    },
    {
@@ -701,8 +749,8 @@
    },
    {
     "team": "Leñeros · Lares",
-    "first": "Samuel",
-    "last": "Valentin",
+    "first": "Jose",
+    "last": "Lopez",
     "num": "5",
     "pos": "G",
     "file": ""
@@ -711,7 +759,23 @@
     "team": "Leñeros · Lares",
     "first": "Miguel",
     "last": "Roman",
+    "num": "6",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Leñeros · Lares",
+    "first": "Lennox",
+    "last": "Rivera",
     "num": "8",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Leñeros · Lares",
+    "first": "Juan",
+    "last": "Gonzalez",
+    "num": "10",
     "pos": "G",
     "file": ""
    },
@@ -725,8 +789,8 @@
    },
    {
     "team": "Leñeros · Lares",
-    "first": "Ricardo",
-    "last": "Romero",
+    "first": "Dereck",
+    "last": "Genoval",
     "num": "13",
     "pos": "G",
     "file": ""
@@ -749,14 +813,6 @@
    },
    {
     "team": "Leñeros · Lares",
-    "first": "Hector",
-    "last": "Natal",
-    "num": "20",
-    "pos": "G",
-    "file": ""
-   },
-   {
-    "team": "Leñeros · Lares",
     "first": "Fernando",
     "last": "Cardona",
     "num": "24",
@@ -765,26 +821,18 @@
    },
    {
     "team": "Leñeros · Lares",
-    "first": "Sariel",
-    "last": "Lopez",
-    "num": "28",
+    "first": "Josean",
+    "last": "Mercado",
+    "num": "77",
     "pos": "F",
     "file": ""
    },
    {
     "team": "Leñeros · Lares",
-    "first": "Eduardo",
-    "last": "Abreu",
-    "num": "34",
+    "first": "Samuel",
+    "last": "Acevedo",
+    "num": "99",
     "pos": "C",
-    "file": ""
-   },
-   {
-    "team": "Leñeros · Lares",
-    "first": "Jose",
-    "last": "Lopez",
-    "num": "55",
-    "pos": "G",
     "file": ""
    },
    {
@@ -797,18 +845,10 @@
    },
    {
     "team": "Peregrinos · Hormigueros",
-    "first": "Hecdiel",
-    "last": "Castillo",
+    "first": "Milton",
+    "last": "Ortiz",
     "num": "5",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Peregrinos · Hormigueros",
-    "first": "Luis",
-    "last": "Rodriguez",
-    "num": "5",
-    "pos": "F",
+    "pos": "C",
     "file": ""
    },
    {
@@ -821,18 +861,26 @@
    },
    {
     "team": "Peregrinos · Hormigueros",
-    "first": "Ruben",
-    "last": "Soto",
-    "num": "10",
-    "pos": "F",
+    "first": "Nerak",
+    "last": "Goycochea",
+    "num": "7",
+    "pos": "G",
     "file": ""
    },
    {
     "team": "Peregrinos · Hormigueros",
-    "first": "Deryk",
-    "last": "Gonzalez",
-    "num": "11",
-    "pos": "SG",
+    "first": "Dariel",
+    "last": "Soto",
+    "num": "8",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Peregrinos · Hormigueros",
+    "first": "Jan",
+    "last": "Perez",
+    "num": "10",
+    "pos": "F",
     "file": ""
    },
    {
@@ -845,17 +893,9 @@
    },
    {
     "team": "Peregrinos · Hormigueros",
-    "first": "Wesley",
-    "last": "Amadeo",
+    "first": "Luis",
+    "last": "Machado",
     "num": "14",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Peregrinos · Hormigueros",
-    "first": "Geovanni",
-    "last": "Ayala",
-    "num": "15",
     "pos": "F",
     "file": ""
    },
@@ -869,22 +909,6 @@
    },
    {
     "team": "Peregrinos · Hormigueros",
-    "first": "Jadiel",
-    "last": "Ozuna",
-    "num": "20",
-    "pos": "SG",
-    "file": ""
-   },
-   {
-    "team": "Peregrinos · Hormigueros",
-    "first": "Armando",
-    "last": "Torres",
-    "num": "21",
-    "pos": "C",
-    "file": ""
-   },
-   {
-    "team": "Peregrinos · Hormigueros",
     "first": "Kevin",
     "last": "Rivera",
     "num": "22",
@@ -893,10 +917,10 @@
    },
    {
     "team": "Peregrinos · Hormigueros",
-    "first": "Guillermo",
-    "last": "Olivieri",
+    "first": "Christian",
+    "last": "Salas",
     "num": "23",
-    "pos": "PF",
+    "pos": "G",
     "file": ""
    },
    {
@@ -909,10 +933,10 @@
    },
    {
     "team": "Peregrinos · Hormigueros",
-    "first": "Dereck",
-    "last": "Sepulveda",
-    "num": "30",
-    "pos": "G",
+    "first": "Wesley",
+    "last": "Amadeo",
+    "num": "29",
+    "pos": "F",
     "file": ""
    },
    {
@@ -941,6 +965,22 @@
    },
    {
     "team": "Piratas · Quebradillas",
+    "first": "Ryan",
+    "last": "De Leon",
+    "num": "2",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Piratas · Quebradillas",
+    "first": "Jessiel",
+    "last": "Pascual",
+    "num": "5",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Piratas · Quebradillas",
     "first": "Joniel",
     "last": "Rivera",
     "num": "6",
@@ -949,42 +989,66 @@
    },
    {
     "team": "Piratas · Quebradillas",
-    "first": "Justin",
-    "last": "Molina",
+    "first": "Nicolas",
+    "last": "Lauranio",
+    "num": "7",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Piratas · Quebradillas",
+    "first": "Jonathan",
+    "last": "Rios",
+    "num": "8",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Piratas · Quebradillas",
+    "first": "Jan",
+    "last": "Zamot",
     "num": "9",
     "pos": "G",
     "file": ""
    },
    {
     "team": "Piratas · Quebradillas",
-    "first": "Wesley",
-    "last": "Rivera",
-    "num": "11",
+    "first": "Jose",
+    "last": "Candelario",
+    "num": "10",
     "pos": "F",
     "file": ""
    },
    {
     "team": "Piratas · Quebradillas",
-    "first": "Miguel",
-    "last": "Rodriguez",
+    "first": "Joseph",
+    "last": "Betancourt",
+    "num": "12",
+    "pos": "C",
+    "file": ""
+   },
+   {
+    "team": "Piratas · Quebradillas",
+    "first": "Gabriel",
+    "last": "Jimenez",
     "num": "13",
     "pos": "F",
     "file": ""
    },
    {
     "team": "Piratas · Quebradillas",
-    "first": "Joamil",
-    "last": "Perez",
+    "first": "Yadiel",
+    "last": "Soto",
     "num": "14",
     "pos": "G",
     "file": ""
    },
    {
     "team": "Piratas · Quebradillas",
-    "first": "Jadiel",
-    "last": "Harrison",
-    "num": "15",
-    "pos": "F",
+    "first": "Jeremy",
+    "last": "Ocasio",
+    "num": "20",
+    "pos": "G",
     "file": ""
    },
    {
@@ -997,14 +1061,6 @@
    },
    {
     "team": "Piratas · Quebradillas",
-    "first": "Jean",
-    "last": "Concepcion",
-    "num": "23",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Piratas · Quebradillas",
     "first": "Nathaniel",
     "last": "Maldonado",
     "num": "24",
@@ -1013,9 +1069,9 @@
    },
    {
     "team": "Piratas · Quebradillas",
-    "first": "Andres",
-    "last": "Torres",
-    "num": "33",
+    "first": "Cristopher",
+    "last": "Perez",
+    "num": "30",
     "pos": "G",
     "file": ""
    },
@@ -1024,55 +1080,31 @@
     "first": "Joseph",
     "last": "Perez",
     "num": "50",
-    "pos": "C/PF",
-    "file": ""
-   },
-   {
-    "team": "Piratas · Quebradillas",
-    "first": "Johnpaul",
-    "last": "Gonzalez",
-    "num": "90",
     "pos": "C",
     "file": ""
    },
    {
     "team": "Piratas · Quebradillas",
-    "first": "Christopher",
-    "last": "Soto",
-    "num": "91",
+    "first": "Anthony",
+    "last": "Ocasio",
+    "num": "77",
     "pos": "G",
     "file": ""
    },
    {
-    "team": "Piratas · Quebradillas",
-    "first": "Yadiel",
-    "last": "Soto",
-    "num": "92",
-    "pos": "F",
+    "team": "Tiburones 603 · Aguadilla",
+    "first": "William",
+    "last": "Lasalle",
+    "num": "00",
+    "pos": "G",
     "file": ""
    },
    {
     "team": "Tiburones 603 · Aguadilla",
-    "first": "Yandel",
-    "last": "Santiago",
-    "num": "0",
-    "pos": "SG/SF",
-    "file": ""
-   },
-   {
-    "team": "Tiburones 603 · Aguadilla",
-    "first": "Joel",
-    "last": "Quinones",
-    "num": "2",
-    "pos": "SF",
-    "file": ""
-   },
-   {
-    "team": "Tiburones 603 · Aguadilla",
-    "first": "Oswald",
-    "last": "Vega",
+    "first": "Jantzen",
+    "last": "Cordero",
     "num": "3",
-    "pos": "F",
+    "pos": "G",
     "file": ""
    },
    {
@@ -1080,7 +1112,7 @@
     "first": "Kelier",
     "last": "Matias",
     "num": "4",
-    "pos": "SG/SF",
+    "pos": "G",
     "file": ""
    },
    {
@@ -1093,58 +1125,50 @@
    },
    {
     "team": "Tiburones 603 · Aguadilla",
-    "first": "Darell",
-    "last": "Medina",
-    "num": "6",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Tiburones 603 · Aguadilla",
-    "first": "Angel",
-    "last": "Pellot",
-    "num": "10",
-    "pos": "F",
-    "file": ""
-   },
-   {
-    "team": "Tiburones 603 · Aguadilla",
-    "first": "Jaycob",
-    "last": "Benejan",
-    "num": "12",
-    "pos": "SF",
+    "first": "Keniel",
+    "last": "Soto",
+    "num": "7",
+    "pos": "G",
     "file": ""
    },
    {
     "team": "Tiburones 603 · Aguadilla",
     "first": "Joel",
     "last": "Acevedo",
+    "num": "8",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Tiburones 603 · Aguadilla",
+    "first": "Justin",
+    "last": "Cuevas",
+    "num": "10",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Tiburones 603 · Aguadilla",
+    "first": "Luis",
+    "last": "Torres",
+    "num": "13",
+    "pos": "G",
+    "file": ""
+   },
+   {
+    "team": "Tiburones 603 · Aguadilla",
+    "first": "Janiel",
+    "last": "Medina",
     "num": "15",
-    "pos": "G",
+    "pos": "F",
     "file": ""
    },
    {
     "team": "Tiburones 603 · Aguadilla",
-    "first": "Juan",
-    "last": "Nieves",
-    "num": "17",
-    "pos": "SG/SF",
-    "file": ""
-   },
-   {
-    "team": "Tiburones 603 · Aguadilla",
-    "first": "Alex",
-    "last": "Soto",
-    "num": "18",
-    "pos": "G",
-    "file": ""
-   },
-   {
-    "team": "Tiburones 603 · Aguadilla",
-    "first": "Jermaine",
-    "last": "Sanchez",
-    "num": "20",
-    "pos": "PG",
+    "first": "Darell",
+    "last": "Medina",
+    "num": "16",
+    "pos": "F",
     "file": ""
    },
    {
@@ -1157,18 +1181,18 @@
    },
    {
     "team": "Tiburones 603 · Aguadilla",
-    "first": "Ricardo",
-    "last": "Ponce",
-    "num": "25",
-    "pos": "G",
+    "first": "Angel",
+    "last": "Negron",
+    "num": "24",
+    "pos": "F",
     "file": ""
    },
    {
     "team": "Tiburones 603 · Aguadilla",
-    "first": "Jonathan",
-    "last": "Rios",
-    "num": "30",
-    "pos": "SG",
+    "first": "Ricardo",
+    "last": "Ponce",
+    "num": "25",
+    "pos": "F",
     "file": ""
    },
    {
@@ -1176,6 +1200,14 @@
     "first": "Jatzeel",
     "last": "Barros",
     "num": "32",
+    "pos": "F",
+    "file": ""
+   },
+   {
+    "team": "Tiburones 603 · Aguadilla",
+    "first": "Harry",
+    "last": "Sosa",
+    "num": "36",
     "pos": "F",
     "file": ""
    }
@@ -1189,250 +1221,53 @@
     "reb": "53",
     "to": "15",
     "fort": [
-     "Test 1",
-     "TEst2",
-     "TEST 3"
+     "Defender la Pintura",
+     "Hacer sentir a Justin Davis como parte del grupo",
+     "Consistencia"
     ],
     "tend": [
-     "Contra 1",
-     "Contra 2",
-     "contra 3"
+     " ",
+     " ",
+     " "
     ],
-    "clave": " Defender la Pintura"
+    "clave": " "
+   },
+   "Cafeteros · Yauco": {
+    "record": "",
+    "oppPpg": "",
+    "tp": "",
+    "ppg": "",
+    "reb": "",
+    "to": "",
+    "fort": [
+     "",
+     "",
+     ""
+    ],
+    "tend": [
+     "",
+     "",
+     ""
+    ],
+    "clave": ""
    }
   },
   "pstats": {
-   "Gallitos · Isabela|Yahir Ramos": {
-    "ppg": "2.8",
-    "rpg": "1.9",
-    "apg": "0.3",
-    "spg": "0.0",
-    "fg": "33.3",
-    "tp": "50.0"
-   },
-   "Gallitos · Isabela|Janiel Deliz": {
-    "ppg": "7.3",
-    "rpg": "5.4",
-    "apg": "2.9",
-    "spg": "2.3",
-    "fg": "31.5",
-    "tp": "23.8"
-   },
-   "Gallitos · Isabela|Javier Quinones": {
-    "ppg": "14.9",
-    "rpg": "6.5",
-    "apg": "2.6",
-    "spg": "1.5",
-    "fg": "45.2",
-    "tp": "35.1"
-   },
-   "Gallitos · Isabela|Gabriel Rosario": {
-    "ppg": "8.9",
-    "rpg": "4.5",
-    "apg": "2.3",
-    "spg": "1.4",
-    "fg": "36.1",
-    "tp": "30.8"
-   },
-   "Gallitos · Isabela|Joel Lopez": {
-    "ppg": "4.2",
-    "rpg": "1.4",
-    "apg": "0.8",
-    "spg": "0.2",
-    "fg": "28.6",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Marcos Velez": {
-    "ppg": "10.0",
-    "rpg": "5.6",
-    "apg": "1.3",
-    "spg": "1.5",
-    "fg": "64.0",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Hector Silva": {
-    "ppg": "0.0",
-    "rpg": "0.7",
-    "apg": "0.0",
-    "spg": "0.0",
-    "fg": "0.0",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Joseph Dimaio": {
-    "ppg": "9.0",
-    "rpg": "5.3",
-    "apg": "1.3",
-    "spg": "0.9",
-    "fg": "41.3",
-    "tp": "11.8"
-   },
-   "Gallitos · Isabela|Eliel Huertas": {
-    "ppg": "0.8",
-    "rpg": "0.6",
-    "apg": "0.6",
-    "spg": "0.8",
-    "fg": "28.6",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Dereck Sepulveda": {
-    "ppg": "2.0",
-    "rpg": "0.0",
-    "apg": "0.5",
-    "spg": "0.3",
-    "fg": "30.0",
-    "tp": "16.7"
-   },
-   "Gallitos · Isabela|Jeremy Altreche": {
-    "ppg": "0.0",
-    "rpg": "0.0",
-    "apg": "0.0",
-    "spg": "0.0",
-    "fg": "0.0",
-    "tp": "0.0"
-   },
-   "Gallitos · Isabela|Anthony Goss": {
-    "ppg": "3.5",
-    "rpg": "1.1",
-    "apg": "2.0",
-    "spg": "1.1",
-    "fg": "36.0",
-    "tp": "23.1"
-   },
-   "Gallitos · Isabela|Leroy Crispin": {
-    "ppg": "5.4",
-    "rpg": "2.3",
-    "apg": "2.1",
-    "spg": "0.5",
-    "fg": "36.4",
-    "tp": "40.0"
-   },
-   "Gallitos · Isabela|Isaac Velez": {
-    "ppg": "6.0",
-    "rpg": "3.1",
-    "apg": "2.0",
-    "spg": "0.8",
-    "fg": "34.0",
-    "tp": "25.0"
-   },
-   "Santeros · Aguada|Joessel Jimenez": {
-    "ppg": "2.8",
-    "rpg": "1.0",
-    "apg": "0.6",
-    "spg": "0.1",
-    "fg": "26.7",
-    "tp": "13.0"
-   },
    "Santeros · Aguada|Nehiel Perez": {
-    "ppg": "6.9",
-    "rpg": "1.4",
-    "apg": "1.6",
-    "spg": "0.8",
-    "fg": "38.2",
-    "tp": "35.0"
-   },
-   "Santeros · Aguada|Edyf Camara": {
-    "ppg": "1.9",
-    "rpg": "1.9",
-    "apg": "0.6",
-    "spg": "0.2",
-    "fg": "23.3",
-    "tp": "6.7"
-   },
-   "Santeros · Aguada|Carlos Franco": {
-    "ppg": "8.4",
-    "rpg": "6.2",
-    "apg": "1.3",
-    "spg": "0.9",
-    "fg": "40.0",
-    "tp": "34.1"
-   },
-   "Santeros · Aguada|Michael Floyd": {
-    "ppg": "0.8",
-    "rpg": "0.3",
-    "apg": "0.3",
-    "spg": "0.3",
-    "fg": "50.0",
-    "tp": "50.0"
-   },
-   "Santeros · Aguada|Kenneth Lopez": {
-    "ppg": "9.0",
-    "rpg": "3.8",
-    "apg": "1.8",
-    "spg": "1.0",
-    "fg": "29.2",
-    "tp": "23.1"
-   },
-   "Santeros · Aguada|Yamil Mercado": {
-    "ppg": "2.0",
-    "rpg": "0.6",
-    "apg": "0.2",
-    "spg": "0.2",
-    "fg": "50.0",
-    "tp": ""
-   },
-   "Santeros · Aguada|Yanuel Ramos": {
-    "ppg": "8.0",
-    "rpg": "2.1",
-    "apg": "5.9",
-    "spg": "2.4",
-    "fg": "33.3",
-    "tp": "26.3"
-   },
-   "Santeros · Aguada|Kelvin Chaparro": {
-    "ppg": "3.0",
-    "rpg": "2.0",
-    "apg": "0.6",
-    "spg": "0.4",
-    "fg": "40.0",
+    "ppg": "14",
+    "rpg": "4",
+    "apg": "2",
+    "spg": "",
+    "fg": "",
     "tp": "33.3"
    },
-   "Santeros · Aguada|Hectiel Castillo": {
-    "ppg": "0.7",
-    "rpg": "2.7",
-    "apg": "1.1",
-    "spg": "0.9",
-    "fg": "18.2",
-    "tp": "0.0"
-   },
-   "Santeros · Aguada|Justin Davis": {
-    "ppg": "23.7",
-    "rpg": "7.0",
-    "apg": "2.6",
-    "spg": "1.7",
-    "fg": "56.8",
-    "tp": "49.2"
-   },
-   "Santeros · Aguada|Jeriel Zayas": {
-    "ppg": "17.9",
-    "rpg": "5.2",
-    "apg": "5.3",
-    "spg": "1.6",
-    "fg": "54.5",
-    "tp": "29.4"
-   },
-   "Santeros · Aguada|Kerry Lorenzo": {
-    "ppg": "6.2",
-    "rpg": "6.4",
-    "apg": "1.8",
-    "spg": "0.8",
-    "fg": "39.6",
-    "tp": "7.1"
-   },
    "Santeros · Aguada|Carlos Barea": {
-    "ppg": "6.5",
-    "rpg": "7.4",
-    "apg": "2.6",
-    "spg": "1.0",
-    "fg": "55.8",
-    "tp": "20.0"
-   },
-   "Santeros · Aguada|Keven Caban": {
-    "ppg": "2.0",
-    "rpg": "2.6",
-    "apg": "1.0",
-    "spg": "0.4",
-    "fg": "38.9",
-    "tp": "0.0"
+    "ppg": "14",
+    "rpg": "13",
+    "apg": "3",
+    "spg": "",
+    "fg": "83.3",
+    "tp": "0"
    }
   },
   "liga": {
@@ -1444,88 +1279,57 @@
    "manual": {},
    "pl": {
     "auto": true,
-    "at": {
-     "Santeros · Aguada": 1797439710127
-    },
-    "gp": {
-     "Santeros · Aguada|Nehiel Perez": 9,
-     "Santeros · Aguada|Edyf Camara": 9,
-     "Santeros · Aguada|Carlos Franco": 10,
-     "Santeros · Aguada|Kenneth Lopez": 8,
-     "Santeros · Aguada|Yanuel Ramos": 9,
-     "Santeros · Aguada|Kelvin Chaparro": 5,
-     "Santeros · Aguada|Justin Davis": 9,
-     "Santeros · Aguada|Jeriel Zayas": 10,
-     "Santeros · Aguada|Yamil Mercado": 5,
-     "Santeros · Aguada|Kerry Lorenzo": 9,
-     "Santeros · Aguada|Carlos Barea": 10,
-     "Santeros · Aguada|Keven Caban": 7,
-     "Santeros · Aguada|Joessel Jimenez": 8,
-     "Santeros · Aguada|Michael Floyd": 6,
-     "Santeros · Aguada|Hectiel Castillo": 7
-    },
-    "ids": {
-     "Alpinistas de Gurabo": "169372",
-     "Artesanos de Las Piedras": "146332",
-     "Avancinos de Villalba": "126503",
-     "Bravos de Cidra": "169373",
-     "Cafeteros de Yauco": "126512",
-     "Capitalinos de San Juan": "126515",
-     "Caribes de Penuelas": "169371",
-     "Cariduros de Fajardo": "126502",
-     "Changos de Naranjito": "146326",
-     "Chicharroneros de Bayamon": "159018",
-     "Cocoteros de Loiza": "126505",
-     "Costeros de Vega Alta": "159021",
-     "Criollos de Caguas": "178487",
-     "Delfines de Salinas": "126511",
-     "Explosivos de Moca": "126514",
-     "Gallitos de Isabela": "126517",
-     "Gigantes de Carolina": "126504",
-     "Grises de Humacao": "126507",
-     "Guardianes de Adjuntas": "146327",
-     "Guerrilleros de Rio Grande": "126513",
-     "Heroes de Toa Alta": "126524",
-     "Indios de Canovanas": "159019",
-     "Industriales de Barceloneta": "178488",
-     "La Tribu de Mayaguez": "126509",
-     "Leneros de Lares": "126529",
-     "Llaneros de Toa Baja": "126533",
-     "Magos de Aguas Buenas": "159020",
-     "Maratonistas de Coamo": "126519",
-     "Mets de Guaynabo": "126523",
-     "Peregrinos de Hormigueros": "126534",
-     "Piratas de Quebradillas": "126508",
-     "Plataneros de Corozal": "146325",
-     "Polluelos de Aibonito": "126520",
-     "Santeros de Aguada": "178489",
-     "Tainos de Jayuya": "126531",
-     "Tiburones de Aguadilla": "126528",
-     "Titanes de Morovis": "126536",
-     "Toros de Cayey": "159017",
-     "Trovadores de Comerio": "126537",
-     "Vejigantes de Ponce": "126538"
-    }
+    "at": {},
+    "gp": {},
+    "ids": {}
    }
   },
   "meta": {
-   "rev": 46,
-   "savedAt": 1797439710395,
-   "savedBy": "LOQYanier"
+   "rev": 90,
+   "savedAt": 1797439137065,
+   "savedBy": "Danny-PC"
   }
  },
  "manual": {
   "sheets": [
    {
-    "name": "Manual 1",
-    "slug": "manual-1",
+    "name": "Polo CG",
+    "slug": "polo-cg",
     "cols": [
      "TITULO",
      "TEXTO"
     ],
     "rows": [
      [
-      "",
+      "Geovanny Polo",
+      "  Analista"
+     ]
+    ]
+   },
+   {
+    "name": "issary CG",
+    "slug": "issary-cg",
+    "cols": [
+     "A",
+     "B"
+    ],
+    "rows": [
+     [
+      "issary Cotto",
+      "Analista"
+     ]
+    ]
+   },
+   {
+    "name": "CONTEXTO",
+    "slug": "contexto",
+    "cols": [
+     "A",
+     "B"
+    ],
+    "rows": [
+     [
+      "Cun bien se esta siguiendo el plan",
       ""
      ]
     ]
