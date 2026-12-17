@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797550335179,
+ "publishedAt": 1797550361800,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -1505,6 +1505,86 @@
     "spg": "0.0",
     "fg": "0.0",
     "tp": "0.0"
+   },
+   "Piratas · Quebradillas|Jessiel Pascual": {
+    "ppg": "0.2",
+    "rpg": "0.2",
+    "apg": "0.3",
+    "spg": "0.0",
+    "fg": "0.0",
+    "tp": "0.0"
+   },
+   "Piratas · Quebradillas|Ryan De Leon": {
+    "ppg": "0.8",
+    "rpg": "0.8",
+    "apg": "0.0",
+    "spg": "0.3",
+    "fg": "20.0",
+    "tp": "33.3"
+   },
+   "Piratas · Quebradillas|Nicolas Lauranio": {
+    "ppg": "6.3",
+    "rpg": "8.4",
+    "apg": "0.8",
+    "spg": "1.1",
+    "fg": "45.9",
+    "tp": "0.0"
+   },
+   "Piratas · Quebradillas|Jonathan Rios": {
+    "ppg": "5.0",
+    "rpg": "2.4",
+    "apg": "0.6",
+    "spg": "0.2",
+    "fg": "34.9",
+    "tp": "31.4"
+   },
+   "Piratas · Quebradillas|Jan Zamot": {
+    "ppg": "4.5",
+    "rpg": "1.8",
+    "apg": "1.7",
+    "spg": "1.3",
+    "fg": "28.8",
+    "tp": "13.9"
+   },
+   "Piratas · Quebradillas|Jose Candelario": {
+    "ppg": "3.8",
+    "rpg": "3.4",
+    "apg": "1.2",
+    "spg": "0.8",
+    "fg": "32.4",
+    "tp": "30.0"
+   },
+   "Piratas · Quebradillas|Joseph Betancourt": {
+    "ppg": "7.3",
+    "rpg": "6.3",
+    "apg": "0.7",
+    "spg": "0.7",
+    "fg": "45.2",
+    "tp": ""
+   },
+   "Piratas · Quebradillas|Gabriel Jimenez": {
+    "ppg": "3.0",
+    "rpg": "1.9",
+    "apg": "0.6",
+    "spg": "0.4",
+    "fg": "31.3",
+    "tp": "30.4"
+   },
+   "Piratas · Quebradillas|Jeremy Ocasio": {
+    "ppg": "10.4",
+    "rpg": "3.6",
+    "apg": "0.5",
+    "spg": "0.5",
+    "fg": "37.6",
+    "tp": "30.4"
+   },
+   "Piratas · Quebradillas|Cristopher Perez": {
+    "ppg": "4.0",
+    "rpg": "1.0",
+    "apg": "0.6",
+    "spg": "0.0",
+    "fg": "47.1",
+    "tp": "50.0"
    }
   },
   "liga": {
@@ -1540,7 +1620,17 @@
      "Piratas · Quebradillas|Nathaniel Maldonado": 11,
      "Piratas · Quebradillas|Joniel Rivera": 7,
      "Piratas · Quebradillas|Joseph Perez": 12,
-     "Piratas · Quebradillas|Yadiel Soto": 1
+     "Piratas · Quebradillas|Yadiel Soto": 1,
+     "Piratas · Quebradillas|Jessiel Pascual": 6,
+     "Piratas · Quebradillas|Ryan De Leon": 4,
+     "Piratas · Quebradillas|Nicolas Lauranio": 10,
+     "Piratas · Quebradillas|Jonathan Rios": 9,
+     "Piratas · Quebradillas|Jan Zamot": 12,
+     "Piratas · Quebradillas|Jose Candelario": 9,
+     "Piratas · Quebradillas|Joseph Betancourt": 12,
+     "Piratas · Quebradillas|Gabriel Jimenez": 11,
+     "Piratas · Quebradillas|Jeremy Ocasio": 11,
+     "Piratas · Quebradillas|Cristopher Perez": 5
     },
     "ids": {
      "Alpinistas de Gurabo": "169372",
