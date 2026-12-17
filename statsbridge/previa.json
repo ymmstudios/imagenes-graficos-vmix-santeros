@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797545401454,
+ "publishedAt": 1797545408747,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -1485,7 +1485,7 @@
    "pl": {
     "auto": false,
     "at": {
-     "Santeros · Aguada": 1797543995862,
+     "Santeros · Aguada": 1797545403448,
      "Piratas · Quebradillas": 1797544004822
     },
     "gp": {
@@ -1555,8 +1555,8 @@
    }
   },
   "meta": {
-   "rev": 49,
-   "savedAt": 1797545397135,
+   "rev": 50,
+   "savedAt": 1797545403706,
    "savedBy": "LOQYanier"
   }
  },
