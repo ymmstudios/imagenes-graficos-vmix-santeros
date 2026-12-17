@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797544000317,
+ "publishedAt": 1797544009458,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -1449,6 +1449,30 @@
     "spg": "1.0",
     "fg": "32.9",
     "tp": "10.0"
+   },
+   "Piratas · Quebradillas|Joniel Rivera": {
+    "ppg": "6.3",
+    "rpg": "2.7",
+    "apg": "0.6",
+    "spg": "0.4",
+    "fg": "31.1",
+    "tp": "28.0"
+   },
+   "Piratas · Quebradillas|Joseph Perez": {
+    "ppg": "8.5",
+    "rpg": "5.0",
+    "apg": "0.1",
+    "spg": "0.4",
+    "fg": "45.5",
+    "tp": ""
+   },
+   "Piratas · Quebradillas|Yadiel Soto": {
+    "ppg": "0.0",
+    "rpg": "1.0",
+    "apg": "1.0",
+    "spg": "0.0",
+    "fg": "0.0",
+    "tp": "0.0"
    }
   },
   "liga": {
@@ -1461,7 +1485,8 @@
    "pl": {
     "auto": true,
     "at": {
-     "Santeros · Aguada": 1797543995862
+     "Santeros · Aguada": 1797543995862,
+     "Piratas · Quebradillas": 1797544004822
     },
     "gp": {
      "Santeros · Aguada|Nehiel Perez": 10,
@@ -1480,7 +1505,10 @@
      "Santeros · Aguada|Michael Floyd": 6,
      "Santeros · Aguada|Hectiel Castillo": 8,
      "Piratas · Quebradillas|Nahim Rodriguez": 12,
-     "Piratas · Quebradillas|Nathaniel Maldonado": 11
+     "Piratas · Quebradillas|Nathaniel Maldonado": 11,
+     "Piratas · Quebradillas|Joniel Rivera": 7,
+     "Piratas · Quebradillas|Joseph Perez": 12,
+     "Piratas · Quebradillas|Yadiel Soto": 1
     },
     "ids": {
      "Alpinistas de Gurabo": "169372",
@@ -1527,8 +1555,8 @@
    }
   },
   "meta": {
-   "rev": 47,
-   "savedAt": 1797543996115,
+   "rev": 48,
+   "savedAt": 1797544005080,
    "savedBy": "LOQYanier"
   }
  },
