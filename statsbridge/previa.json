@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797545414584,
+ "publishedAt": 1797545438646,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -1486,7 +1486,7 @@
     "auto": false,
     "at": {
      "Santeros · Aguada": 1797545403448,
-     "Piratas · Quebradillas": 1797545409997
+     "Piratas · Quebradillas": 1797545433703
     },
     "gp": {
      "Santeros · Aguada|Nehiel Perez": 10,
@@ -1555,8 +1555,8 @@
    }
   },
   "meta": {
-   "rev": 51,
-   "savedAt": 1797545410257,
+   "rev": 52,
+   "savedAt": 1797545433969,
    "savedBy": "LOQYanier"
   }
  },
