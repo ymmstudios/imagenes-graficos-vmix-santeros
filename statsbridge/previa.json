@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797550361800,
+ "publishedAt": 1797550367801,
  "publishedBy": "LOQYanier",
  "prep": {
   "v": 2,
@@ -1585,6 +1585,14 @@
     "spg": "0.0",
     "fg": "47.1",
     "tp": "50.0"
+   },
+   "Piratas · Quebradillas|Anthony Ocasio": {
+    "ppg": "4.5",
+    "rpg": "2.0",
+    "apg": "1.1",
+    "spg": "0.8",
+    "fg": "51.7",
+    "tp": "21.4"
    }
   },
   "liga": {
@@ -1598,7 +1606,7 @@
     "auto": false,
     "at": {
      "Santeros · Aguada": 1797545459921,
-     "Piratas · Quebradillas": 1797545465230
+     "Piratas · Quebradillas": 1797550363236
     },
     "gp": {
      "Santeros · Aguada|Nehiel Perez": 10,
@@ -1630,7 +1638,8 @@
      "Piratas · Quebradillas|Joseph Betancourt": 12,
      "Piratas · Quebradillas|Gabriel Jimenez": 11,
      "Piratas · Quebradillas|Jeremy Ocasio": 11,
-     "Piratas · Quebradillas|Cristopher Perez": 5
+     "Piratas · Quebradillas|Cristopher Perez": 5,
+     "Piratas · Quebradillas|Anthony Ocasio": 8
     },
     "ids": {
      "Alpinistas de Gurabo": "169372",
@@ -1677,8 +1686,8 @@
    }
   },
   "meta": {
-   "rev": 57,
-   "savedAt": 1797550238179,
+   "rev": 58,
+   "savedAt": 1797550363490,
    "savedBy": "LOQYanier"
   }
  },
