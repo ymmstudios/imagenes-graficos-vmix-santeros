@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797620737399,
+ "publishedAt": 1797636146233,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -2313,7 +2313,7 @@
    "pl": {
     "auto": true,
     "at": {
-     "Santeros · Aguada": 1797620721175,
+     "Santeros · Aguada": 1797636141784,
      "La tribu · Mayagüez": 1797439888535,
      "Piratas · Quebradillas": 1797620732940
     },
@@ -2410,8 +2410,8 @@
    }
   },
   "meta": {
-   "rev": 102,
-   "savedAt": 1797620733191,
+   "rev": 103,
+   "savedAt": 1797636142035,
    "savedBy": "Danny-PC"
   }
  },
