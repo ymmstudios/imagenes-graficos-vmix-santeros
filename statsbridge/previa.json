@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797792729272,
+ "publishedAt": 1797792747652,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -2430,7 +2430,7 @@
      "Santeros · Aguada": 1797792714859,
      "La tribu · Mayagüez": 1797439888535,
      "Piratas · Quebradillas": 1797636217671,
-     "Industriales · Barceloneta": 1797792724853
+     "Industriales · Barceloneta": 1797792743238
     },
     "gp": {
      "Santeros · Aguada|Joessel Jimenez": 8,
@@ -2539,8 +2539,8 @@
    }
   },
   "meta": {
-   "rev": 111,
-   "savedAt": 1797792725104,
+   "rev": 112,
+   "savedAt": 1797792743489,
    "savedBy": "Danny-PC"
   }
  },
