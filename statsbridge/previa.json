@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797792694316,
+ "publishedAt": 1797792699785,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -1625,7 +1625,7 @@
   "liga": {
    "url": "",
    "auto": true,
-   "at": 1797792690865,
+   "at": 1797792699618,
    "teams": {
     "Alpinistas de Gurabo": {
      "pj": 8,
@@ -2308,7 +2308,9 @@
      "fg": 44.8
     }
    },
-   "map": {},
+   "map": {
+    "Piratas · Quebradillas": "Industriales de Barceloneta"
+   },
    "manual": {},
    "pl": {
     "auto": true,
@@ -2410,8 +2412,8 @@
    }
   },
   "meta": {
-   "rev": 106,
-   "savedAt": 1797792691116,
+   "rev": 107,
+   "savedAt": 1797792695635,
    "savedBy": "Danny-PC"
   }
  },
