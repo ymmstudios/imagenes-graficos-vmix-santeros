@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797792719266,
+ "publishedAt": 1797792724190,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -1644,6 +1644,78 @@
     "spg": "0.2",
     "fg": "40.0",
     "tp": "25.0"
+   },
+   "Industriales · Barceloneta|Jaycob Colon": {
+    "ppg": "2.7",
+    "rpg": "1.7",
+    "apg": "0.6",
+    "spg": "0.5",
+    "fg": "28.6",
+    "tp": "25.0"
+   },
+   "Industriales · Barceloneta|Carlos Feliciano": {
+    "ppg": "11.8",
+    "rpg": "14.0",
+    "apg": "2.9",
+    "spg": "1.2",
+    "fg": "48.1",
+    "tp": "20.0"
+   },
+   "Industriales · Barceloneta|Richard Rodriguez": {
+    "ppg": "10.8",
+    "rpg": "2.5",
+    "apg": "1.6",
+    "spg": "1.1",
+    "fg": "36.3",
+    "tp": "27.3"
+   },
+   "Industriales · Barceloneta|Kreisler Trinidad": {
+    "ppg": "0.5",
+    "rpg": "1.3",
+    "apg": "0.5",
+    "spg": "0.3",
+    "fg": "28.6",
+    "tp": "25.0"
+   },
+   "Industriales · Barceloneta|Joaniel Sierra": {
+    "ppg": "0.0",
+    "rpg": "0.0",
+    "apg": "0.0",
+    "spg": "0.0",
+    "fg": "0.0",
+    "tp": "0.0"
+   },
+   "Industriales · Barceloneta|Joseph Barreto": {
+    "ppg": "3.8",
+    "rpg": "2.0",
+    "apg": "0.6",
+    "spg": "0.4",
+    "fg": "48.3",
+    "tp": "41.7"
+   },
+   "Industriales · Barceloneta|Fernando Barreto": {
+    "ppg": "11.7",
+    "rpg": "2.9",
+    "apg": "2.3",
+    "spg": "1.2",
+    "fg": "40.2",
+    "tp": "29.8"
+   },
+   "Industriales · Barceloneta|Dereck Miranda": {
+    "ppg": "1.5",
+    "rpg": "1.0",
+    "apg": "0.0",
+    "spg": "0.0",
+    "fg": "33.3",
+    "tp": "50.0"
+   },
+   "Industriales · Barceloneta|Christian Artiga": {
+    "ppg": "5.8",
+    "rpg": "3.5",
+    "apg": "1.3",
+    "spg": "0.1",
+    "fg": "42.9",
+    "tp": "40.0"
    }
   },
   "liga": {
@@ -2392,7 +2464,16 @@
      "Piratas · Quebradillas|Anthony Ocasio": 8,
      "Industriales · Barceloneta|Yadiel Concepcion": 10,
      "Industriales · Barceloneta|Kenuel Pimentel": 8,
-     "Industriales · Barceloneta|Josean Serrano": 9
+     "Industriales · Barceloneta|Josean Serrano": 9,
+     "Industriales · Barceloneta|Jaycob Colon": 11,
+     "Industriales · Barceloneta|Carlos Feliciano": 11,
+     "Industriales · Barceloneta|Richard Rodriguez": 8,
+     "Industriales · Barceloneta|Kreisler Trinidad": 11,
+     "Industriales · Barceloneta|Joaniel Sierra": 3,
+     "Industriales · Barceloneta|Joseph Barreto": 9,
+     "Industriales · Barceloneta|Fernando Barreto": 10,
+     "Industriales · Barceloneta|Dereck Miranda": 2,
+     "Industriales · Barceloneta|Christian Artiga": 11
     },
     "ids": {
      "Alpinistas de Gurabo": "169372",
