@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797792724190,
+ "publishedAt": 1797792729272,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -1716,6 +1716,22 @@
     "spg": "0.1",
     "fg": "42.9",
     "tp": "40.0"
+   },
+   "Industriales · Barceloneta|Lemuel Sanchez": {
+    "ppg": "2.3",
+    "rpg": "1.0",
+    "apg": "0.0",
+    "spg": "0.5",
+    "fg": "30.8",
+    "tp": "28.6"
+   },
+   "Industriales · Barceloneta|Ogel Santiago": {
+    "ppg": "15.0",
+    "rpg": "4.8",
+    "apg": "3.0",
+    "spg": "1.5",
+    "fg": "38.8",
+    "tp": "40.4"
    }
   },
   "liga": {
@@ -2413,7 +2429,8 @@
     "at": {
      "Santeros · Aguada": 1797792714859,
      "La tribu · Mayagüez": 1797439888535,
-     "Piratas · Quebradillas": 1797636217671
+     "Piratas · Quebradillas": 1797636217671,
+     "Industriales · Barceloneta": 1797792724853
     },
     "gp": {
      "Santeros · Aguada|Joessel Jimenez": 8,
@@ -2473,7 +2490,9 @@
      "Industriales · Barceloneta|Joseph Barreto": 9,
      "Industriales · Barceloneta|Fernando Barreto": 10,
      "Industriales · Barceloneta|Dereck Miranda": 2,
-     "Industriales · Barceloneta|Christian Artiga": 11
+     "Industriales · Barceloneta|Christian Artiga": 11,
+     "Industriales · Barceloneta|Lemuel Sanchez": 8,
+     "Industriales · Barceloneta|Ogel Santiago": 11
     },
     "ids": {
      "Alpinistas de Gurabo": "169372",
@@ -2520,8 +2539,8 @@
    }
   },
   "meta": {
-   "rev": 110,
-   "savedAt": 1797792715109,
+   "rev": 111,
+   "savedAt": 1797792725104,
    "savedBy": "Danny-PC"
   }
  },
