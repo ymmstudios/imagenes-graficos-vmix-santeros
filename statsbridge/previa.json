@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1797792703985,
+ "publishedAt": 1797792712124,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -1254,12 +1254,12 @@
   },
   "pstats": {
    "Santeros · Aguada|Nehiel Perez": {
-    "ppg": "6.5",
+    "ppg": "5.9",
     "rpg": "1.7",
-    "apg": "1.8",
+    "apg": "1.7",
     "spg": "0.8",
-    "fg": "34.4",
-    "tp": "31.9"
+    "fg": "32.4",
+    "tp": "30.6"
    },
    "Santeros · Aguada|Carlos Barea": {
     "ppg": "6.1",
@@ -1278,28 +1278,28 @@
     "tp": "13.0"
    },
    "Santeros · Aguada|Edyf Camara": {
-    "ppg": "1.9",
-    "rpg": "1.9",
+    "ppg": "1.7",
+    "rpg": "1.8",
     "apg": "0.5",
-    "spg": "0.2",
-    "fg": "25.8",
-    "tp": "6.7"
+    "spg": "0.3",
+    "fg": "23.5",
+    "tp": "5.6"
    },
    "Santeros · Aguada|Carlos Franco": {
-    "ppg": "8.3",
-    "rpg": "6.4",
-    "apg": "1.5",
-    "spg": "0.8",
-    "fg": "38.8",
-    "tp": "31.9"
+    "ppg": "8.9",
+    "rpg": "6.1",
+    "apg": "1.4",
+    "spg": "0.9",
+    "fg": "39.6",
+    "tp": "32.7"
    },
    "Santeros · Aguada|Michael Floyd": {
-    "ppg": "0.8",
-    "rpg": "0.3",
+    "ppg": "1.7",
+    "rpg": "0.7",
     "apg": "0.3",
-    "spg": "0.3",
+    "spg": "0.4",
     "fg": "50.0",
-    "tp": "50.0"
+    "tp": "40.0"
    },
    "Santeros · Aguada|Kenneth Lopez": {
     "ppg": "8.4",
@@ -1318,12 +1318,12 @@
     "tp": ""
    },
    "Santeros · Aguada|Yanuel Ramos": {
-    "ppg": "8.0",
-    "rpg": "2.6",
-    "apg": "5.7",
-    "spg": "2.2",
-    "fg": "35.1",
-    "tp": "24.4"
+    "ppg": "8.1",
+    "rpg": "2.5",
+    "apg": "6.3",
+    "spg": "2.5",
+    "fg": "35.7",
+    "tp": "23.9"
    },
    "Santeros · Aguada|Kelvin Chaparro": {
     "ppg": "2.8",
@@ -1625,7 +1625,7 @@
   "liga": {
    "url": "",
    "auto": true,
-   "at": 1797792699618,
+   "at": 1797792707762,
    "teams": {
     "Alpinistas de Gurabo": {
      "pj": 8,
@@ -2321,13 +2321,13 @@
     },
     "gp": {
      "Santeros · Aguada|Joessel Jimenez": 8,
-     "Santeros · Aguada|Edyf Camara": 10,
-     "Santeros · Aguada|Nehiel Perez": 10,
-     "Santeros · Aguada|Carlos Franco": 11,
-     "Santeros · Aguada|Michael Floyd": 6,
+     "Santeros · Aguada|Edyf Camara": 11,
+     "Santeros · Aguada|Nehiel Perez": 11,
+     "Santeros · Aguada|Carlos Franco": 12,
+     "Santeros · Aguada|Michael Floyd": 7,
      "Santeros · Aguada|Kenneth Lopez": 9,
      "Santeros · Aguada|Yamil Mercado": 5,
-     "Santeros · Aguada|Yanuel Ramos": 10,
+     "Santeros · Aguada|Yanuel Ramos": 11,
      "Santeros · Aguada|Kelvin Chaparro": 6,
      "Santeros · Aguada|Hecdiel Castillo": 8,
      "Santeros · Aguada|Justin Davis": 10,
@@ -2412,8 +2412,8 @@
    }
   },
   "meta": {
-   "rev": 108,
-   "savedAt": 1797792699869,
+   "rev": 109,
+   "savedAt": 1797792708013,
    "savedBy": "Danny-PC"
   }
  },
