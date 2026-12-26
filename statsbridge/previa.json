@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1798313201570,
+ "publishedAt": 1798313245037,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -1732,6 +1732,126 @@
     "spg": "1.5",
     "fg": "38.8",
     "tp": "40.4"
+   },
+   "Cafeteros · Yauco|Jose Del Rosario": {
+    "ppg": "17.1",
+    "rpg": "5.6",
+    "apg": "7.5",
+    "spg": "1.4",
+    "fg": "34.7",
+    "tp": "29.1"
+   },
+   "Cafeteros · Yauco|Luis Rigual": {
+    "ppg": "4.4",
+    "rpg": "4.2",
+    "apg": "3.9",
+    "spg": "1.1",
+    "fg": "29.6",
+    "tp": "31.1"
+   },
+   "Cafeteros · Yauco|Jaime Santiago": {
+    "ppg": "2.4",
+    "rpg": "1.5",
+    "apg": "0.2",
+    "spg": "0.5",
+    "fg": "34.3",
+    "tp": "16.7"
+   },
+   "Cafeteros · Yauco|Fernando Gonzalez": {
+    "ppg": "10.5",
+    "rpg": "2.8",
+    "apg": "1.5",
+    "spg": "1.3",
+    "fg": "61.3",
+    "tp": "57.1"
+   },
+   "Cafeteros · Yauco|Ramon Martinez": {
+    "ppg": "1.4",
+    "rpg": "1.0",
+    "apg": "0.0",
+    "spg": "0.3",
+    "fg": "37.5",
+    "tp": "33.3"
+   },
+   "Cafeteros · Yauco|Marcos Wiscovitch": {
+    "ppg": "0.7",
+    "rpg": "0.7",
+    "apg": "0.3",
+    "spg": "0.0",
+    "fg": "33.3",
+    "tp": "0.0"
+   },
+   "Cafeteros · Yauco|Jesus Quinones": {
+    "ppg": "1.0",
+    "rpg": "1.3",
+    "apg": "0.1",
+    "spg": "0.2",
+    "fg": "38.5",
+    "tp": ""
+   },
+   "Cafeteros · Yauco|Ernesto Torres": {
+    "ppg": "12.8",
+    "rpg": "3.0",
+    "apg": "1.0",
+    "spg": "1.8",
+    "fg": "43.9",
+    "tp": "37.8"
+   },
+   "Cafeteros · Yauco|Jepcer Ruiz": {
+    "ppg": "1.6",
+    "rpg": "0.7",
+    "apg": "0.1",
+    "spg": "0.0",
+    "fg": "23.1",
+    "tp": "23.1"
+   },
+   "Cafeteros · Yauco|Justin Zayas": {
+    "ppg": "0.2",
+    "rpg": "0.0",
+    "apg": "0.7",
+    "spg": "0.0",
+    "fg": "0.0",
+    "tp": ""
+   },
+   "Cafeteros · Yauco|Edgar Saez": {
+    "ppg": "0.1",
+    "rpg": "1.0",
+    "apg": "0.1",
+    "spg": "0.1",
+    "fg": "0.0",
+    "tp": "0.0"
+   },
+   "Cafeteros · Yauco|Guillermo Olivieri": {
+    "ppg": "13.2",
+    "rpg": "8.8",
+    "apg": "2.0",
+    "spg": "1.0",
+    "fg": "57.6",
+    "tp": "0.0"
+   },
+   "Cafeteros · Yauco|Marcos Martinez": {
+    "ppg": "1.3",
+    "rpg": "1.5",
+    "apg": "0.0",
+    "spg": "0.0",
+    "fg": "40.0",
+    "tp": "20.0"
+   },
+   "Cafeteros · Yauco|Neftali Acevedo": {
+    "ppg": "3.9",
+    "rpg": "3.1",
+    "apg": "1.2",
+    "spg": "0.7",
+    "fg": "27.1",
+    "tp": "25.0"
+   },
+   "Cafeteros · Yauco|Jaime Perez": {
+    "ppg": "24.8",
+    "rpg": "7.2",
+    "apg": "2.9",
+    "spg": "1.6",
+    "fg": "58.1",
+    "tp": "28.8"
    }
   },
   "liga": {
@@ -2430,7 +2550,8 @@
      "Santeros · Aguada": 1797799138708,
      "La tribu · Mayagüez": 1797439888535,
      "Piratas · Quebradillas": 1797636217671,
-     "Industriales · Barceloneta": 1797792743238
+     "Industriales · Barceloneta": 1797792743238,
+     "Cafeteros · Yauco": 1798313240674
     },
     "gp": {
      "Santeros · Aguada|Joessel Jimenez": 8,
@@ -2492,7 +2613,22 @@
      "Industriales · Barceloneta|Dereck Miranda": 2,
      "Industriales · Barceloneta|Christian Artiga": 11,
      "Industriales · Barceloneta|Lemuel Sanchez": 8,
-     "Industriales · Barceloneta|Ogel Santiago": 11
+     "Industriales · Barceloneta|Ogel Santiago": 11,
+     "Cafeteros · Yauco|Jose Del Rosario": 12,
+     "Cafeteros · Yauco|Luis Rigual": 13,
+     "Cafeteros · Yauco|Jaime Santiago": 13,
+     "Cafeteros · Yauco|Fernando Gonzalez": 4,
+     "Cafeteros · Yauco|Ramon Martinez": 7,
+     "Cafeteros · Yauco|Marcos Wiscovitch": 3,
+     "Cafeteros · Yauco|Jesus Quinones": 12,
+     "Cafeteros · Yauco|Ernesto Torres": 11,
+     "Cafeteros · Yauco|Jepcer Ruiz": 7,
+     "Cafeteros · Yauco|Justin Zayas": 6,
+     "Cafeteros · Yauco|Edgar Saez": 7,
+     "Cafeteros · Yauco|Guillermo Olivieri": 13,
+     "Cafeteros · Yauco|Marcos Martinez": 11,
+     "Cafeteros · Yauco|Neftali Acevedo": 10,
+     "Cafeteros · Yauco|Jaime Perez": 13
     },
     "ids": {
      "Alpinistas de Gurabo": "169372",
@@ -2539,8 +2675,8 @@
    }
   },
   "meta": {
-   "rev": 114,
-   "savedAt": 1797799138959,
+   "rev": 115,
+   "savedAt": 1798313240925,
    "savedBy": "Danny-PC"
   }
  },
