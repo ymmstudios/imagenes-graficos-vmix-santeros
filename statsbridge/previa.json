@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1798313245037,
+ "publishedAt": 1798313269558,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -1254,20 +1254,20 @@
   },
   "pstats": {
    "Santeros · Aguada|Nehiel Perez": {
-    "ppg": "5.9",
+    "ppg": "5.4",
     "rpg": "1.7",
-    "apg": "1.7",
+    "apg": "1.6",
     "spg": "0.8",
-    "fg": "32.4",
-    "tp": "30.6"
+    "fg": "30.6",
+    "tp": "28.8"
    },
    "Santeros · Aguada|Carlos Barea": {
-    "ppg": "5.8",
-    "rpg": "7.3",
-    "apg": "2.4",
+    "ppg": "5.5",
+    "rpg": "7.4",
+    "apg": "2.5",
     "spg": "0.9",
-    "fg": "50.0",
-    "tp": "14.3"
+    "fg": "45.6",
+    "tp": "12.5"
    },
    "Santeros · Aguada|Joessel Jimenez": {
     "ppg": "2.8",
@@ -1278,36 +1278,36 @@
     "tp": "13.0"
    },
    "Santeros · Aguada|Edyf Camara": {
-    "ppg": "1.7",
+    "ppg": "1.6",
     "rpg": "1.8",
-    "apg": "0.5",
+    "apg": "0.4",
     "spg": "0.3",
     "fg": "23.5",
     "tp": "5.6"
    },
    "Santeros · Aguada|Carlos Franco": {
     "ppg": "8.9",
-    "rpg": "6.1",
+    "rpg": "5.9",
     "apg": "1.4",
     "spg": "0.9",
-    "fg": "39.6",
-    "tp": "32.7"
+    "fg": "38.7",
+    "tp": "31.1"
    },
    "Santeros · Aguada|Michael Floyd": {
-    "ppg": "1.7",
-    "rpg": "0.7",
+    "ppg": "1.5",
+    "rpg": "0.6",
     "apg": "0.3",
-    "spg": "0.4",
+    "spg": "0.5",
     "fg": "50.0",
     "tp": "40.0"
    },
    "Santeros · Aguada|Kenneth Lopez": {
-    "ppg": "8.4",
-    "rpg": "3.4",
+    "ppg": "9.2",
+    "rpg": "3.1",
     "apg": "1.7",
-    "spg": "1.0",
-    "fg": "27.0",
-    "tp": "21.3"
+    "spg": "1.1",
+    "fg": "30.6",
+    "tp": "22.5"
    },
    "Santeros · Aguada|Yamil Mercado": {
     "ppg": "2.0",
@@ -1318,55 +1318,55 @@
     "tp": ""
    },
    "Santeros · Aguada|Yanuel Ramos": {
-    "ppg": "8.1",
-    "rpg": "2.5",
-    "apg": "6.3",
-    "spg": "2.5",
-    "fg": "35.7",
-    "tp": "23.9"
+    "ppg": "7.8",
+    "rpg": "2.4",
+    "apg": "6.2",
+    "spg": "2.6",
+    "fg": "35.2",
+    "tp": "22.9"
    },
    "Santeros · Aguada|Kelvin Chaparro": {
-    "ppg": "2.8",
-    "rpg": "2.2",
-    "apg": "0.5",
+    "ppg": "2.4",
+    "rpg": "2.0",
+    "apg": "0.4",
     "spg": "0.3",
-    "fg": "43.8",
+    "fg": "41.2",
     "tp": "33.3"
    },
    "Santeros · Aguada|Hecdiel Castillo": {
-    "ppg": "1.4",
-    "rpg": "3.1",
-    "apg": "1.1",
-    "spg": "0.7",
-    "fg": "31.3",
-    "tp": "33.3"
+    "ppg": "1.3",
+    "rpg": "2.9",
+    "apg": "1.0",
+    "spg": "0.6",
+    "fg": "27.8",
+    "tp": "20.0"
    },
    "Santeros · Aguada|Justin Davis": {
-    "ppg": "24.1",
+    "ppg": "24.0",
     "rpg": "7.1",
-    "apg": "2.5",
-    "spg": "1.9",
-    "fg": "53.2",
+    "apg": "2.4",
+    "spg": "2.0",
+    "fg": "52.9",
     "tp": "42.5"
    },
    "Santeros · Aguada|Jeriel Zayas": {
-    "ppg": "19.7",
-    "rpg": "5.3",
-    "apg": "5.0",
+    "ppg": "19.0",
+    "rpg": "5.1",
+    "apg": "4.9",
     "spg": "1.8",
-    "fg": "54.4",
-    "tp": "30.4"
+    "fg": "52.1",
+    "tp": "28.0"
    },
    "Santeros · Aguada|Kerry Lorenzo": {
-    "ppg": "6.5",
-    "rpg": "6.1",
-    "apg": "1.6",
-    "spg": "1.0",
-    "fg": "39.1",
-    "tp": "5.3"
+    "ppg": "7.2",
+    "rpg": "6.7",
+    "apg": "1.9",
+    "spg": "1.1",
+    "fg": "40.8",
+    "tp": "4.5"
    },
    "Santeros · Aguada|Keven Caban": {
-    "ppg": "2.0",
+    "ppg": "1.8",
     "rpg": "2.4",
     "apg": "0.9",
     "spg": "0.4",
@@ -2547,7 +2547,7 @@
    "pl": {
     "auto": true,
     "at": {
-     "Santeros · Aguada": 1797799138708,
+     "Santeros · Aguada": 1798313265142,
      "La tribu · Mayagüez": 1797439888535,
      "Piratas · Quebradillas": 1797636217671,
      "Industriales · Barceloneta": 1797792743238,
@@ -2555,20 +2555,20 @@
     },
     "gp": {
      "Santeros · Aguada|Joessel Jimenez": 8,
-     "Santeros · Aguada|Edyf Camara": 11,
-     "Santeros · Aguada|Nehiel Perez": 11,
-     "Santeros · Aguada|Carlos Franco": 12,
-     "Santeros · Aguada|Michael Floyd": 7,
-     "Santeros · Aguada|Kenneth Lopez": 9,
+     "Santeros · Aguada|Edyf Camara": 12,
+     "Santeros · Aguada|Nehiel Perez": 12,
+     "Santeros · Aguada|Carlos Franco": 13,
+     "Santeros · Aguada|Michael Floyd": 8,
+     "Santeros · Aguada|Kenneth Lopez": 10,
      "Santeros · Aguada|Yamil Mercado": 5,
-     "Santeros · Aguada|Yanuel Ramos": 11,
-     "Santeros · Aguada|Kelvin Chaparro": 6,
-     "Santeros · Aguada|Hecdiel Castillo": 9,
-     "Santeros · Aguada|Justin Davis": 11,
-     "Santeros · Aguada|Jeriel Zayas": 12,
-     "Santeros · Aguada|Kerry Lorenzo": 11,
-     "Santeros · Aguada|Carlos Barea": 12,
-     "Santeros · Aguada|Keven Caban": 9,
+     "Santeros · Aguada|Yanuel Ramos": 12,
+     "Santeros · Aguada|Kelvin Chaparro": 7,
+     "Santeros · Aguada|Hecdiel Castillo": 10,
+     "Santeros · Aguada|Justin Davis": 12,
+     "Santeros · Aguada|Jeriel Zayas": 13,
+     "Santeros · Aguada|Kerry Lorenzo": 12,
+     "Santeros · Aguada|Carlos Barea": 13,
+     "Santeros · Aguada|Keven Caban": 10,
      "La tribu · Mayagüez|Michael Rivera": 11,
      "La tribu · Mayagüez|Jadiel Ozuna": 7,
      "La tribu · Mayagüez|Ryan Martinez": 6,
@@ -2675,8 +2675,8 @@
    }
   },
   "meta": {
-   "rev": 115,
-   "savedAt": 1798313240925,
+   "rev": 116,
+   "savedAt": 1798313265393,
    "savedBy": "Danny-PC"
   }
  },
