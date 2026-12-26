@@ -1,7 +1,7 @@
 {
  "export": "statsbridge-bundle",
  "v": 1,
- "publishedAt": 1798317296939,
+ "publishedAt": 1798325446134,
  "publishedBy": "Danny-PC",
  "prep": {
   "v": 2,
@@ -2541,7 +2541,8 @@
     }
    },
    "map": {
-    "Piratas · Quebradillas": "Industriales de Barceloneta"
+    "Piratas · Quebradillas": "Industriales de Barceloneta",
+    "Industriales · Barceloneta": "Cafeteros de Yauco"
    },
    "manual": {},
    "pl": {
@@ -2675,8 +2676,8 @@
    }
   },
   "meta": {
-   "rev": 117,
-   "savedAt": 1798313297716,
+   "rev": 119,
+   "savedAt": 1798325441862,
    "savedBy": "Danny-PC"
   }
  },
